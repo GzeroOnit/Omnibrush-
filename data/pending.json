@@ -853,6 +853,18 @@
       "firstSeen": "2026-12-05",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-8eb10b0a4cfe81d9",
+      "type": "news",
+      "detected": "announcement",
+      "gameId": "",
+      "title": "「白銀の城」，ガチャ100回分以上のリリース記念特典や★5キャラクターの獲得特典を発表。コナン・ドイル財団とのグローバルコラボ企画も",
+      "url": "https://www.4gamer.net/games/908/G090896/20261204059/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-05",
+      "approved": false,
+      "game": {}
     }
   ]
 }
