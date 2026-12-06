@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-06T07:31:00Z",
+  "updated": "2026-12-06T20:30:13Z",
   "items": [
+    {
+      "id": "0b669197ef239851",
+      "title": "Punishing: Gray Raven 7th anniversary - Everything you need to know about the RPG's epic festivities",
+      "url": "https://www.pocketgamer.com/punishing-gray-raven/7th-anniversary/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-06T13:00:00Z",
+      "gameIds": [
+        "punishing-gray-raven"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "075bc4f66c1eff0c",
+      "title": "[AGF] 전술인형과 함께 새로운 전장으로, 소녀전선: 블루 코버넌트",
+      "url": "https://bbs.ruliweb.com/news/read/232946",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-06T08:30:00Z",
+      "gameIds": [
+        "girls-frontline"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "18418594927c4af3",
+      "title": "Tower of Fantasy tier list - Best weapons and characters for PVE and PVP",
+      "url": "https://www.pocketgamer.com/tower-of-fantasy/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-06T08:00:00Z",
+      "gameIds": [
+        "tower-of-fantasy"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ef542347e11d3afe",
+      "title": "Wuthering Waves tier list and who to pick at the start",
+      "url": "https://www.pocketgamer.com/wuthering-waves/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-06T06:32:00Z",
+      "gameIds": [
+        "wuthering-waves"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "8e7e148e73ab8e59",
+      "title": "Genshin Impact tier list V7.2.0 - Mitya, Valeriy [December 2026]",
+      "url": "https://www.pocketgamer.com/genshin-impact/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-06T06:23:00Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
     {
       "id": "15173f8595bf4811",
       "title": "男性向けタイトルに強いWemade Connect，新作を日本へ次々に投入。「ロストソード」は事前登録を受付中，「OZ」は日本でサービス終了したあのタイトルが男性向けに生まれ変わる！?［AGF2026］",
@@ -1584,18 +1644,6 @@
       "kind": ""
     },
     {
-      "id": "18418594927c4af3",
-      "title": "Tower of Fantasy tier list - Best weapons and characters for PVE and PVP",
-      "url": "https://www.pocketgamer.com/tower-of-fantasy/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T08:00:00Z",
-      "gameIds": [
-        "tower-of-fantasy"
-      ],
-      "kind": ""
-    },
-    {
       "id": "805b1e91ee041b73",
       "title": "위메이드커넥트, 로스트 소드 일본 사전예약 시작",
       "url": "https://www.inven.co.kr/webzine/news/?news=323530",
@@ -1650,48 +1698,6 @@
         "the-seven-deadly-sins-origin"
       ],
       "kind": ""
-    },
-    {
-      "id": "48bd696cf5b30731",
-      "title": "디컴퍼니, 7대7 축구 전략 게임 '사커워즈(Soccerwarz)', 오늘(18일) 전 세계 정식 출시",
-      "url": "https://bbs.ruliweb.com/news/read/232098",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-18T05:55:22Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "03672fbd9fe99323",
-      "title": "넷마블 '페이트/그랜드 오더', 한국 서비스 9주년 기념 캠페인 오는 19일(목) 실시",
-      "url": "https://bbs.ruliweb.com/news/read/232090",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-18T04:00:17Z",
-      "gameIds": [
-        "fate-grand-order"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "6608ba05f6d04f84",
-      "title": "Tree of Savior M, the upcoming multiplatform MMORPG from IMC Games, opens pre-registration",
-      "url": "https://www.pocketgamer.com/tree-of-savior-m/pre-registration-now-open/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-17T13:14:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "964307169fdccccf",
-      "title": "SoulSeoul, 국산 로그라이트 '서울 좀비 시티' 11월 25일 스팀 정식 출시",
-      "url": "https://bbs.ruliweb.com/news/read/232043",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-17T10:20:56Z",
-      "gameIds": [],
-      "kind": "release-date"
     }
   ]
 }
