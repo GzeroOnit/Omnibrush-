@@ -865,6 +865,30 @@
       "firstSeen": "2026-12-05",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-15173f8595bf4811",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "",
+      "title": "男性向けタイトルに強いWemade Connect，新作を日本へ次々に投入。「ロストソード」は事前登録を受付中，「OZ」は日本でサービス終了したあのタイトルが男性向けに生まれ変わる！?［AGF2026］",
+      "url": "https://www.4gamer.net/games/037/G103729/20261206001/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-06",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-b7df0917706f758f",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "silver-palace",
+      "title": "정식 서비스 콘텐츠 그리고 이후의 로드맵 공개, '실버 팰리스' 정식 출시 프리뷰 방송",
+      "url": "https://bbs.ruliweb.com/news/read/232939",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-06",
+      "approved": false,
+      "game": {}
     }
   ]
 }
