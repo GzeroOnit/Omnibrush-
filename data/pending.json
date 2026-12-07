@@ -889,6 +889,66 @@
       "firstSeen": "2026-12-06",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-294067b03d2607f2",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "마상소프트, 지난주 3일(목)부터 ‘콜오브카오스’ 신규 서버 ‘페오니아’ 사전예약 진행 중",
+      "url": "https://bbs.ruliweb.com/news/read/232997",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-07",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-f02bad0b61c5b43f",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "㈜카카오게임즈 ‘오딘: 발할라 라이징’ 신규 전직 클래스 ‘듀얼 슈터’ 사전등록 오늘(7일) 시작",
+      "url": "https://bbs.ruliweb.com/news/read/232985",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-07",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-89585486fd5f40a3",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "[신작투표소] 100만 동접 가능할까? POE2, ‘곧’ 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324273",
+      "source": "Inven",
+      "firstSeen": "2026-12-07",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-23e33c64163f4d11",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "오딘, 신규 클래스 듀얼 슈터 사전등록 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324286",
+      "source": "Inven",
+      "firstSeen": "2026-12-07",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-f9ff8012db2bac41",
+      "type": "news",
+      "detected": "announcement",
+      "gameId": "silver-palace",
+      "title": "실버 팰리스, 프리뷰 방송서 출시 혜택 공개",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324284",
+      "source": "Inven",
+      "firstSeen": "2026-12-07",
+      "approved": false,
+      "game": {}
     }
   ]
 }

@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-06T20:30:13Z",
+  "updated": "2026-12-07T08:09:11Z",
   "items": [
+    {
+      "id": "294067b03d2607f2",
+      "title": "마상소프트, 지난주 3일(목)부터 ‘콜오브카오스’ 신규 서버 ‘페오니아’ 사전예약 진행 중",
+      "url": "https://bbs.ruliweb.com/news/read/232997",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-07T07:02:58Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "89585486fd5f40a3",
+      "title": "[신작투표소] 100만 동접 가능할까? POE2, ‘곧’ 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324273",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-07T06:47:42Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "53ca6a78630c1cdb",
+      "title": "「崩壊：スターレイル」，次なる開拓の舞台「ムメイカイ」の情報は12月11日に公開か。12月12日にはVer.5.0のキャラクター予告も",
+      "url": "https://www.4gamer.net/games/599/G059954/20261207012/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-07T05:21:30Z",
+      "gameIds": [
+        "honkai-star-rail"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "edee8959ebd5f368",
+      "title": "레벨 인피니트 ‘승리의 여신: 니케’, ‘AGF 2026’ 부스 6일(일) 성황리 마무리",
+      "url": "https://bbs.ruliweb.com/news/read/232987",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-07T05:14:04Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "f02bad0b61c5b43f",
+      "title": "㈜카카오게임즈 ‘오딘: 발할라 라이징’ 신규 전직 클래스 ‘듀얼 슈터’ 사전등록 오늘(7일) 시작",
+      "url": "https://bbs.ruliweb.com/news/read/232985",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-07T05:04:46Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "23e33c64163f4d11",
+      "title": "오딘, 신규 클래스 듀얼 슈터 사전등록 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324286",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-07T05:02:57Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "f9ff8012db2bac41",
+      "title": "실버 팰리스, 프리뷰 방송서 출시 혜택 공개",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324284",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-07T05:01:45Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": "announcement"
+    },
+    {
+      "id": "69ed86ee5ea7733e",
+      "title": "퍼즐앤드래곤, 신데렐라 걸즈 협업 7종 추가",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324279",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-07T01:28:25Z",
+      "gameIds": [
+        "puzzle-and-dragons"
+      ],
+      "kind": ""
+    },
     {
       "id": "0b669197ef239851",
       "title": "Punishing: Gray Raven 7th anniversary - Everything you need to know about the RPG's epic festivities",
@@ -1606,96 +1694,6 @@
       "published": "2026-11-18T12:58:00Z",
       "gameIds": [
         "raid-shadow-legends"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "3323004d641459ee",
-      "title": "The Game Awards reveals its 2026 nominees for mobile with NTE, Arknights and Where Winds Meet",
-      "url": "https://www.pocketgamer.com/the-game-awards/2026-mobile-nominees-unveiled/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T11:47:00Z",
-      "gameIds": [
-        "arknights"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "0f55616db719f8f8",
-      "title": "スマートフォン向けMMORPG「晴空物語 もふもふランド」，2027年1月19日15：00をもってサービス終了",
-      "url": "https://www.4gamer.net/games/784/G078439/20261118044/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-18T11:19:34Z",
-      "gameIds": [],
-      "kind": "end-of-service"
-    },
-    {
-      "id": "7329762ca6bbd754",
-      "title": "Cookie Run Kingdom: Boucheael Cookie Toppings and Beascuits guide",
-      "url": "https://www.pocketgamer.com/cookie-run-kingdom/boucheael-cookie-toppings-beascuits/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T09:04:00Z",
-      "gameIds": [
-        "cookie-run-kingdom"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "805b1e91ee041b73",
-      "title": "위메이드커넥트, 로스트 소드 일본 사전예약 시작",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323530",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-18T07:18:12Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "79b2123640aee7f5",
-      "title": "쿠키런: 킹덤, 종언의 천사 업데이트 진행",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323529",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-18T07:17:49Z",
-      "gameIds": [
-        "cookie-run-kingdom"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "3746b319687568ca",
-      "title": "「The Game Awards 2026」公開各獎項提名作品！《Grand Theft Auto VI》入圍8大獎，《明日方舟：終末地》《異環》角逐最佳手機遊戲！",
-      "url": "https://news.qoo-app.com/post/449775/the-game-awards-2026-nominees",
-      "source": "QooApp News",
-      "lang": "zh",
-      "published": "2026-11-18T07:11:00Z",
-      "gameIds": [
-        "arknights"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "0d5b351aa2e3fed3",
-      "title": "젠가(JENGA), 액션 RPG ‘너랑나랑 레벨업’ 12월 1일 글로벌 정식 출시",
-      "url": "https://bbs.ruliweb.com/news/read/232100",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-18T07:01:17Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "81d01c63fadf3754",
-      "title": "일곱 개의 대죄: Origin, 메라스큘라 추가",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323512",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-18T07:01:08Z",
-      "gameIds": [
-        "the-seven-deadly-sins-origin"
       ],
       "kind": ""
     }
