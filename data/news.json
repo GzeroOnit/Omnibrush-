@@ -1,6 +1,128 @@
 {
-  "updated": "2026-12-08T01:59:05Z",
+  "updated": "2026-12-08T18:24:15Z",
   "items": [
+    {
+      "id": "377cb465b7d0aa7b",
+      "title": "알케론, 얼리 액세스 중 서비스 종료 결정",
+      "url": "https://bbs.ruliweb.com/news/read/233051",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-08T14:51:57Z",
+      "gameIds": [],
+      "kind": "end-of-service"
+    },
+    {
+      "id": "4af0b05158cd239d",
+      "title": "Ananta's eight-minute trailer shows off the depth of its GTA-inspired world",
+      "url": "https://www.pocketgamer.com/project-mugen/new-eight-minute-trailer-released/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-08T13:28:00Z",
+      "gameIds": [
+        "ananta"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "f1769c42b5771616",
+      "title": "'클라나드', '헤븐 번즈 레드'의 마에다 준, 인두암으로 별세...향년 52세",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324339",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-08T09:31:26Z",
+      "gameIds": [
+        "heaven-burns-red"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "2d19e9bc54a78c59",
+      "title": "㈜넥슨 ‘블루 아카이브’ 메인스토리 2부 ‘오디세이아 편’ 업데이트 오늘(8일) 진행",
+      "url": "https://bbs.ruliweb.com/news/read/233045",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-08T07:11:29Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "c73ed3957b597e5c",
+      "title": "블루 아카이브, 메인스토리 2부 업데이트",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324335",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-08T07:06:31Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "78de24065b730837",
+      "title": "세시소프트, 천상비M2 PC·모바일 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324332",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-08T06:53:21Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "42d71c7583d98fbd",
+      "title": "세시소프트 ‘천상비M2’, 오늘(8일) 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/233043",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-08T06:34:16Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "88b35cb14ddb46ca",
+      "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+      "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-08T05:51:17Z",
+      "gameIds": [],
+      "kind": "beta"
+    },
+    {
+      "id": "1093acf6fbecf59f",
+      "title": "「ファイアーエムブレム ヒーローズ」，メインストーリー第11部が12月8日16：00に開幕。救世英雄のヴェロニカをはじめとした新英雄も参戦",
+      "url": "https://www.4gamer.net/games/369/G036904/20261208006/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-08T03:40:01Z",
+      "gameIds": [
+        "fire-emblem-heroes"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "11840b94164f7559",
+      "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
+      "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-08T01:35:50Z",
+      "gameIds": [
+        "ananta"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "a7a0c1f463cb35b9",
+      "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
+      "url": "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-08T01:00:58Z",
+      "gameIds": [],
+      "kind": "beta"
+    },
     {
       "id": "515ea3bc02d2d5eb",
       "title": "Silver Palace offers you an hour-long preview ahead of the ARPG's upcoming release",
@@ -1573,132 +1695,6 @@
       "published": "2026-11-20T00:34:50Z",
       "gameIds": [
         "solo-leveling-arise"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "a64c5a8811d1be25",
-      "title": "Girls' Frontline: The Lunasia Covenant reveals 2027 release date in new trailer",
-      "url": "https://www.pocketgamer.com/girls-frontline-blue-butterfly-contract/lunasia-covenant-release-date-reveal/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-19T16:16:00Z",
-      "gameIds": [
-        "girls-frontline"
-      ],
-      "kind": "release-date"
-    },
-    {
-      "id": "a5924fa3b1de1956",
-      "title": "「アークナイツ：エンドフィールド 1st Anniversary Festival」，2027年1月10日，11日に幕張メッセで開催",
-      "url": "https://www.4gamer.net/games/622/G062211/20261119026/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-19T09:02:13Z",
-      "gameIds": [
-        "arknights"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "d1326a9fccfea966",
-      "title": "㈜카카오게임즈 ‘우마무스메 프리티 더비’ 신규 스토리 이벤트 ‘서머 데이즈 『You』 그라피티’ 오늘(19일) 개최",
-      "url": "https://bbs.ruliweb.com/news/read/232160",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-19T07:27:55Z",
-      "gameIds": [
-        "umamusume-pretty-derby"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "bae92036530b91d7",
-      "title": "「App Store Awards 2026」ファイナリスト45作品を発表。「デイヴ・ザ・ダイバー」「アークナイツ：エンドフィールド」「紅の砂漠 Enhanced」などが選出",
-      "url": "https://www.4gamer.net/games/059/G105976/20261119020/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-19T07:10:08Z",
-      "gameIds": [
-        "arknights-endfield"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "235a719074b74ed3",
-      "title": "MMO戦略シミュレーション「太閤立志伝 乱世立身録」，事前登録の受付をApp StoreとGoogle Playで開始",
-      "url": "https://www.4gamer.net/games/059/G105971/20261119021/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-19T06:46:50Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "eba652dbba981c4b",
-      "title": "Girls’ Frontline: The Lunasia Covenant launches in 2027",
-      "url": "https://www.gematsu.com/2026/11/girls-frontline-the-lunasia-covenant-launches-in-2027",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-11-19T05:15:51Z",
-      "gameIds": [
-        "girls-frontline"
-      ],
-      "kind": "release-date"
-    },
-    {
-      "id": "66ebb34f94e412b6",
-      "title": "[인터뷰] 조나단 로저스, \"'PoE2' 정식 출시 목표는 이용자 100만 명\"",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323597",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-19T04:22:55Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "0b7f2ad5fe78ed78",
-      "title": "[패치] 메이플x블루 아카이브 콜라보! 11월 19일 업데이트 한눈에 보기",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323585",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-19T02:43:56Z",
-      "gameIds": [
-        "blue-archive"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "0a6ec73fba117fdb",
-      "title": "승리의 여신: 니케, 신규 SSR 니케 '스카이' 합류",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323580",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-19T01:46:03Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "6fd7c821a2fa81a3",
-      "title": "ストラテジーディフェンスゲーム「Gate of Gates」，スマートフォン＆PC向けクローズドβテストを12月中に開催。参加者を募集中",
-      "url": "https://www.4gamer.net/games/956/G095600/20261117040/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-19T01:00:00Z",
-      "gameIds": [],
-      "kind": "beta"
-    },
-    {
-      "id": "90e23a347ed57906",
-      "title": "スマホゲームのセルラン分析（2026年11月5日〜11月11日）。今週も1位は「勝利の女神：NIKKE」。7月〜9月に登場した新作の国内ランキングも",
-      "url": "https://www.4gamer.net/games/456/G045622/20261116002/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-19T00:00:00Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
       ],
       "kind": ""
     }

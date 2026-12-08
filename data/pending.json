@@ -949,6 +949,66 @@
       "firstSeen": "2026-12-07",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-88b35cb14ddb46ca",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "",
+      "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+      "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+      "source": "Gematsu",
+      "firstSeen": "2026-12-08",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-a7a0c1f463cb35b9",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "",
+      "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
+      "url": "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available",
+      "source": "Gematsu",
+      "firstSeen": "2026-12-08",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-377cb465b7d0aa7b",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "",
+      "title": "알케론, 얼리 액세스 중 서비스 종료 결정",
+      "url": "https://bbs.ruliweb.com/news/read/233051",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-08",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-42d71c7583d98fbd",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "세시소프트 ‘천상비M2’, 오늘(8일) 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/233043",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-08",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-78de24065b730837",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "세시소프트, 천상비M2 PC·모바일 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324332",
+      "source": "Inven",
+      "firstSeen": "2026-12-08",
+      "approved": false,
+      "game": {}
     }
   ]
 }
