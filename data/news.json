@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-07T08:09:11Z",
+  "updated": "2026-12-08T01:59:05Z",
   "items": [
+    {
+      "id": "515ea3bc02d2d5eb",
+      "title": "Silver Palace offers you an hour-long preview ahead of the ARPG's upcoming release",
+      "url": "https://www.pocketgamer.com/silver-palace/new-preview/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-07T12:00:00Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "6700d7deacfa8b63",
+      "title": "「崩壊：スターレイル」，Ver.4.8「フィルムから来た旅人」予告番組を12月11日20：30から配信。「ゼンレスゾーンゼロ」コラボのコンテンツを紹介",
+      "url": "https://www.4gamer.net/games/599/G059954/20261207036/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-07T11:16:15Z",
+      "gameIds": [
+        "honkai-star-rail",
+        "zenless-zone-zero"
+      ],
+      "kind": ""
+    },
     {
       "id": "294067b03d2607f2",
       "title": "마상소프트, 지난주 3일(목)부터 ‘콜오브카오스’ 신규 서버 ‘페오니아’ 사전예약 진행 중",
@@ -10,6 +35,18 @@
       "published": "2026-12-07T07:02:58Z",
       "gameIds": [],
       "kind": "pre-registration"
+    },
+    {
+      "id": "8f5ad2959753307b",
+      "title": "Dragon Ball Legends best teams and combinations",
+      "url": "https://www.pocketgamer.com/dragon-ball-legends/best-teams/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-07T07:01:00Z",
+      "gameIds": [
+        "dragon-ball-legends"
+      ],
+      "kind": ""
     },
     {
       "id": "89585486fd5f40a3",
@@ -1662,38 +1699,6 @@
       "published": "2026-11-19T00:00:00Z",
       "gameIds": [
         "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "cccfcdac7aba76a0",
-      "title": "Interview: Astrae Oratio's game director offers new insights into the upcoming RPG's combat after closed beta",
-      "url": "https://www.pocketgamer.com/astrae-oratio/closed-beta-test-combat-reactions/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T17:38:00Z",
-      "gameIds": [],
-      "kind": "beta"
-    },
-    {
-      "id": "a2c44e063e57095c",
-      "title": "Dragon Ruins II offers you bare-bones, rock-hard dungeon-crawling action, now in pre-registration on Android",
-      "url": "https://www.pocketgamer.com/dragon-ruins-ii/now-in-pre-registration-on-android/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T13:32:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "4ff28b576a59be46",
-      "title": "30 Days: Outbreak is the new zombie extraction shooter from Raid: Shadow Legends' Plarium",
-      "url": "https://www.pocketgamer.com/30-days-outbreak/now-in-soft-launch-for-poland-and-ukraine/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-18T12:58:00Z",
-      "gameIds": [
-        "raid-shadow-legends"
       ],
       "kind": ""
     }
