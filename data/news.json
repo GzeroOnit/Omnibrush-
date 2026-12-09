@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-08T18:24:15Z",
+  "updated": "2026-12-09T11:20:39Z",
   "items": [
+    {
+      "id": "86e7729044b50114",
+      "title": "「アークナイツ：エンドフィールド」，劉慈欣氏のSF小説を原作とする映画「流転の地球3」とのコラボを発表",
+      "url": "https://www.4gamer.net/games/622/G062211/20261209030/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-09T08:48:50Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": "announcement"
+    },
+    {
+      "id": "822cc55f8e034d4d",
+      "title": "승리의 여신: 니케, 세 번째 오케스트라 개최",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324364",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-09T02:57:20Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
     {
       "id": "377cb465b7d0aa7b",
       "title": "알케론, 얼리 액세스 중 서비스 종료 결정",
@@ -1671,32 +1695,6 @@
       "published": "2026-11-20T05:21:32Z",
       "gameIds": [],
       "kind": "beta"
-    },
-    {
-      "id": "eafe6d1da4421ec3",
-      "title": "Wuthering Waves, Azur Lane, Chaos Zero Nightmare - We've Gacha Covered",
-      "url": "https://www.pocketgamer.com/weve-gacha-covered/november-20th-2026/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-20T04:00:00Z",
-      "gameIds": [
-        "chaos-zero-nightmare",
-        "wuthering-waves",
-        "azur-lane"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f485d594a14634c7",
-      "title": "나 혼자만 레벨업:어라이즈, 탈리아 데 로시 추가",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323635",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-20T00:34:50Z",
-      "gameIds": [
-        "solo-leveling-arise"
-      ],
-      "kind": ""
     }
   ]
 }
