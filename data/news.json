@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-09T11:20:39Z",
+  "updated": "2026-12-10T03:00:00Z",
   "items": [
+    {
+      "id": "ae0a0a5534aa0e91",
+      "title": "리니지M 중국판 천당: 혈통, 2027년 1월 6일 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324404",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-10T01:16:32Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "b12c1fb6f0ea5938",
+      "title": "타이베이 게임쇼 2027, B2B 사전등록 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324406",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-10T01:15:22Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "24393d5879174a15",
+      "title": "일곱 개의 대죄: Origin, 세라녹스 추가",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324392",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-10T00:55:10Z",
+      "gameIds": [
+        "the-seven-deadly-sins-origin"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "748e37dfe9f164f2",
+      "title": "Monster Warlord: Legend Reborn sees Com2uS' hit creature-collector return to mobile, with pre-registration open now",
+      "url": "https://www.pocketgamer.com/monster-warlord-legend-reborn/pre-registration-ios-android/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-09T15:50:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
     {
       "id": "86e7729044b50114",
       "title": "「アークナイツ：エンドフィールド」，劉慈欣氏のSF小説を原作とする映画「流転の地球3」とのコラボを発表",
@@ -167,8 +209,8 @@
       "lang": "ja",
       "published": "2026-12-07T11:16:15Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -1649,52 +1691,6 @@
         "honkai-star-rail"
       ],
       "kind": ""
-    },
-    {
-      "id": "991af004e3f20517",
-      "title": "Chasing Kaleidorider closed ‘Doki Test’ begins December 17",
-      "url": "https://www.gematsu.com/2026/11/chasing-kaleidorider-closed-doki-test-begins-december-17",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-11-20T12:00:13Z",
-      "gameIds": [
-        "chasing-kaleidorider"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "abb36192f5b2e75f",
-      "title": "「崩壊：スターレイル」×モバイルSuica，タイアップ企画を11月23日から実施。限定カードフェイスが抽選でもらえる",
-      "url": "https://www.4gamer.net/games/599/G059954/20261120036/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-20T11:02:26Z",
-      "gameIds": [
-        "honkai-star-rail"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "b08ec21a64afb693",
-      "title": "그라비티 네오싸이언 ‘퍼즐앤드래곤’, 애니메이션 ‘블리치 천년혈전편’과 콜라보레이션 오늘(20일) 시작",
-      "url": "https://bbs.ruliweb.com/news/read/232222",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-20T05:22:51Z",
-      "gameIds": [
-        "puzzle-and-dragons"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "0bb017fd29c88f51",
-      "title": "「シーオブレムナンツ」，12月4日にスタートするクローズドβテスト「ドーンブレイカー号テスト」の参加者募集を開始",
-      "url": "https://www.4gamer.net/games/915/G091599/20261120015/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-20T05:21:32Z",
-      "gameIds": [],
-      "kind": "beta"
     }
   ]
 }

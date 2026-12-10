@@ -1009,6 +1009,42 @@
       "firstSeen": "2026-12-08",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-748e37dfe9f164f2",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "Monster Warlord: Legend Reborn sees Com2uS' hit creature-collector return to mobile, with pre-registration open now",
+      "url": "https://www.pocketgamer.com/monster-warlord-legend-reborn/pre-registration-ios-android/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-ae0a0a5534aa0e91",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "리니지M 중국판 천당: 혈통, 2027년 1월 6일 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324404",
+      "source": "Inven",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-b12c1fb6f0ea5938",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "타이베이 게임쇼 2027, B2B 사전등록 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324406",
+      "source": "Inven",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
     }
   ]
 }
