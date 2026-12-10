@@ -1045,6 +1045,90 @@
       "firstSeen": "2026-12-10",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-3256fd749c632206",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "Dead Account: Two Blue Flames is a team-based roguelite based on the popular manga, pre-registration now open",
+      "url": "https://www.pocketgamer.com/dead-account-two-blue-flames/pre-registration-opened/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-c786fc0cef34bacd",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "「白銀の城」の事前登録者数が全世界で3500万人に到達。正式リリース後に★4「コーディリア・不良生徒」や推理弾20個が配布される",
+      "url": "https://www.4gamer.net/games/908/G090896/20261210053/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-6459e056fc974fec",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "젠틀몬스터(Gentle Monster)‘ 인텔리전트 아이웨어’ 한국∙미국 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/233172",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-silver-palace-googlePlay-global-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "silver-palace",
+      "title": "Silver Palace (global): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=en&gl=US",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-silver-palace-googlePlay-jp-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "silver-palace",
+      "title": "Silver Palace (jp): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=en&gl=JP",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-silver-palace-googlePlay-kr-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "silver-palace",
+      "title": "Silver Palace (kr): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=en&gl=KR",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "store-silver-palace-googlePlay-tw_sea-available-",
+      "type": "store",
+      "detected": "available",
+      "gameId": "silver-palace",
+      "title": "Silver Palace (tw_sea): Store page looks live; check whether the game has released in this region",
+      "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=en&gl=TW",
+      "source": "googlePlay",
+      "firstSeen": "2026-12-10",
+      "approved": false,
+      "game": {}
     }
   ]
 }

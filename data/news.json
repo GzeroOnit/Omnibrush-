@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-10T03:00:00Z",
+  "updated": "2026-12-10T22:42:38Z",
   "items": [
+    {
+      "id": "3256fd749c632206",
+      "title": "Dead Account: Two Blue Flames is a team-based roguelite based on the popular manga, pre-registration now open",
+      "url": "https://www.pocketgamer.com/dead-account-two-blue-flames/pre-registration-opened/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-10T16:43:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "6459e056fc974fec",
+      "title": "젠틀몬스터(Gentle Monster)‘ 인텔리전트 아이웨어’ 한국∙미국 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/233172",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-10T14:00:00Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "c786fc0cef34bacd",
+      "title": "「白銀の城」の事前登録者数が全世界で3500万人に到達。正式リリース後に★4「コーディリア・不良生徒」や推理弾20個が配布される",
+      "url": "https://www.4gamer.net/games/908/G090896/20261210053/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-10T12:23:57Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "897bb9bad48ee9d0",
+      "title": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates",
+      "url": "https://www.pocketgamer.com/neverness-to-everness/tga-2026-interview/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-10T10:00:00Z",
+      "gameIds": [
+        "neverness-to-everness"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "cc00cb040801ede5",
+      "title": "Genshin Impact, Goddess of Victory: Nikke, Reverse: 1999 - We've Gacha Covered",
+      "url": "https://www.pocketgamer.com/weve-gacha-covered/december-10th-2026/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-10T07:10:00Z",
+      "gameIds": [
+        "goddess-of-victory-nikke",
+        "genshin-impact",
+        "reverse-1999"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ebd2a09711c3e00f",
+      "title": "「鳴潮」Ver.4.0 第五章を先行プレイ。ストライダーメカスーツで空を飛んだり海に潜ったり，バトったり共闘してみたり",
+      "url": "https://www.4gamer.net/games/634/G063420/20261208022/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-10T04:00:00Z",
+      "gameIds": [
+        "wuthering-waves"
+      ],
+      "kind": ""
+    },
     {
       "id": "ae0a0a5534aa0e91",
       "title": "리니지M 중국판 천당: 혈통, 2027년 1월 6일 정식 출시",
@@ -1620,75 +1688,6 @@
       "published": "2026-11-22T02:45:00Z",
       "gameIds": [
         "love-and-deepspace"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "408c22eff07cdbe1",
-      "title": "Arknights: Endfield version update ‘Meeting You in the World o’Shrooms’ launches November 25",
-      "url": "https://www.gematsu.com/2026/11/arknights-endfield-version-update-meeting-you-in-the-world-oshrooms-launches-november-25",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-11-21T12:00:56Z",
-      "gameIds": [
-        "arknights-endfield"
-      ],
-      "kind": "release-date"
-    },
-    {
-      "id": "03b9f7e4a253abb6",
-      "title": "「三国志:九州覇業」日本向けAndroid版クローズドβテストがスタート。事前登録も開始され，武将「趙雲」や最大390連分のガチャなどの特典が明らかに",
-      "url": "https://www.4gamer.net/games/060/G106031/20261121001/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-20T22:30:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "c61487837892e647",
-      "title": "Mixcity Swap is an upcoming card battler that promises you it's the anti gacha",
-      "url": "https://www.pocketgamer.com/mixcity-swap/coming-soon-to-mobile/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-20T17:49:00Z",
-      "gameIds": [],
-      "kind": ""
-    },
-    {
-      "id": "cde1cd3383d8a215",
-      "title": "「アズールプロミリア」，限定キャラクターの「塗山小玉」「源千代」やリリース記念のオフラインイベントなど，ゲーム内外の情報が明らかに",
-      "url": "https://www.4gamer.net/games/784/G078489/20261120023/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-20T13:35:27Z",
-      "gameIds": [
-        "azur-promilia"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f2fe306f844adc96",
-      "title": "Zenless Zone Zero version 3.4 update ‘The Finality of the Day’ launches December 2",
-      "url": "https://www.gematsu.com/2026/11/zenless-zone-zero-version-3-4-update-the-finality-of-the-day-launches-december-2",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-11-20T13:05:15Z",
-      "gameIds": [
-        "zenless-zone-zero"
-      ],
-      "kind": "release-date"
-    },
-    {
-      "id": "d93ad1a95601055b",
-      "title": "「崩壊：スターレイル」とのコラボも開催。「ゼンレスゾーンゼロ」，Ver.3.4“ついには長き，日の終わり”を12月2日にリリース決定",
-      "url": "https://www.4gamer.net/games/630/G063081/20261120048/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-20T12:39:46Z",
-      "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
       ],
       "kind": ""
     }
