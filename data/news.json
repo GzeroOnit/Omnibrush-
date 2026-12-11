@@ -1,6 +1,149 @@
 {
-  "updated": "2026-12-10T22:42:38Z",
+  "updated": "2026-12-11T15:04:39Z",
   "items": [
+    {
+      "id": "a4e87b1ee8bd1960",
+      "title": "「アズールレーン」に新規UR「ル・ファンタスク」「ノルマンディー」が参戦。10周年プロジェクトの始動も発表",
+      "url": "https://www.4gamer.net/games/390/G039084/20261211081/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T13:37:34Z",
+      "gameIds": [
+        "azur-lane"
+      ],
+      "kind": "announcement"
+    },
+    {
+      "id": "c84abedbe1648bdf",
+      "title": "「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
+      "url": "https://www.4gamer.net/games/599/G059954/20261211104/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T13:18:27Z",
+      "gameIds": [
+        "zenless-zone-zero",
+        "honkai-star-rail"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "056ca658e91f5b33",
+      "title": "「ドールズフロントライン2：エクシリウム」のコミケ109特設サイトが公開に。角度を変えるとコレダが目を開くうちわをブースで配布",
+      "url": "https://www.4gamer.net/games/548/G054848/20261211100/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T12:15:42Z",
+      "gameIds": [
+        "girls-frontline-2-exilium"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "3e6b6d656fe0fd06",
+      "title": "「ペルソナ５: The Phantom X」Ver.5.0アップデートを配信。第5章「追想と真実」や，新★5キャラ「新井 素羽」登場",
+      "url": "https://www.4gamer.net/games/840/G084066/20261211092/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T11:03:43Z",
+      "gameIds": [
+        "persona5-the-phantom-x"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "a74e5a723e321e9d",
+      "title": "「勝利の女神：NIKKE」，PARCO GAMESコラボイベントを開幕",
+      "url": "https://www.4gamer.net/games/685/G068576/20261211089/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T11:01:44Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "a8e126f764b89ffa",
+      "title": "Silver Palace pre-downloads are now open, with one more trailer to make you believe the hype",
+      "url": "https://www.pocketgamer.com/silver-palace/pre-downloads/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-11T10:38:00Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "92a273c3675b22ef",
+      "title": "에픽세븐, 재의 묵시·신규 영웅 프시케 업데이트",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324512",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-11T07:15:22Z",
+      "gameIds": [
+        "epic-seven"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "993902ad71b948e2",
+      "title": "Honkai: Star Rail drops Tifa-shaped surprise at The Game Awards with FF7 crossover tease",
+      "url": "https://www.pocketgamer.com/honkai-star-rail/ff7-collab-teaser/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-11T07:11:00Z",
+      "gameIds": [
+        "honkai-star-rail"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "9692d768ae88608e",
+      "title": "오컬트 FPS 건즈 오브 에스카톤 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324506",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-11T06:29:40Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "220234e001b76597",
+      "title": "「アークナイツ：エンドフィールド」2.0新章がテーマの最新動画が公開に",
+      "url": "https://www.4gamer.net/games/622/G062211/20261211065/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T05:10:02Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "1ad2d088a1d23da5",
+      "title": "「崩壊：スターレイル」と「FINAL FANTASY VII」リメイクのコラボが2027年第3四半期に実施決定。ティファが登場するトレイラーが公開に",
+      "url": "https://www.4gamer.net/games/599/G059992/20261211046/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T03:45:35Z",
+      "gameIds": [
+        "honkai-star-rail"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "5ef8c71f5a39a942",
+      "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
+      "url": "https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-11T03:28:15Z",
+      "gameIds": [
+        "honkai-star-rail"
+      ],
+      "kind": "announcement"
+    },
     {
       "id": "3256fd749c632206",
       "title": "Dead Account: Two Blue Flames is a team-based roguelite based on the popular manga, pre-registration now open",
@@ -1550,144 +1693,6 @@
       "published": "2026-11-24T09:31:38Z",
       "gameIds": [
         "wuthering-waves"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "a7f2d25e9bca78ca",
-      "title": "엠게임, 무협 방치형 RPG 귀혼키우기 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323771",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-24T04:08:46Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "acca496886d4c70f",
-      "title": "Raid: Shadow Legends lets you know what is best in life with its Conan the Barbarian collaboration",
-      "url": "https://www.pocketgamer.com/raid-shadow-legends/conan-the-barbarian-collab/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-23T17:43:00Z",
-      "gameIds": [
-        "raid-shadow-legends"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "42e5213ea1cec486",
-      "title": "Arknights: Endfield gets trippy in the World O'Shrooms update",
-      "url": "https://www.pocketgamer.com/arknights-endfield/world-oshrooms-update/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-23T12:30:00Z",
-      "gameIds": [
-        "arknights-endfield"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "9fbaa7a8a06a27e5",
-      "title": "페이트/그랜드 오더, AGF 부스·프로그램 공개",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323728",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-23T06:34:56Z",
-      "gameIds": [
-        "fate-grand-order"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "9fb57b1779e41207",
-      "title": "넷마블 ‘페이트/그랜드 오더’, ‘AGF 2026’ 부스 조감도 및 프로그램 공개",
-      "url": "https://bbs.ruliweb.com/news/read/232280",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-23T06:34:54Z",
-      "gameIds": [
-        "fate-grand-order"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "2bba187b437d16c0",
-      "title": "신규 캐릭터와 콘텐츠 추가, '보이드 다이버' 내년 1월 20일 정식 출시 확정",
-      "url": "https://bbs.ruliweb.com/news/read/232277",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-23T05:00:00Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "2c294415fe93ff15",
-      "title": "'보이드 다이버', 2027년 1월 20일 스팀 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323720",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-23T03:31:55Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "7e7d280ceb0cb3e7",
-      "title": "컴투스 ‘서머너즈 워: 천공의 아레나’, 블랙 프라이데이 이벤트 오늘(23일) 시작",
-      "url": "https://bbs.ruliweb.com/news/read/232270",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-23T02:49:22Z",
-      "gameIds": [
-        "summoners-war"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "889e8e371d5de561",
-      "title": "This Week’s Japanese Game Releases: Azur Promilia, Expelled from Paradise: The Stellar Angel, more",
-      "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-azur-promilia-expelled-from-paradise-the-stellar-angel-more",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-11-23T02:36:01Z",
-      "gameIds": [
-        "azur-promilia"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "202707a9de647a32",
-      "title": "소녀전선: 블루 코버넌트, AGF 2026 참가",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323708",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-23T01:48:26Z",
-      "gameIds": [
-        "girls-frontline"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f1f8c7e798ceb616",
-      "title": "명일방주: 엔드필드, 25일 버섯 동산 모험 공개",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323706",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-23T01:41:44Z",
-      "gameIds": [
-        "arknights"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "f773fe8082295282",
-      "title": "Love and Deepspace codes active in November 2026",
-      "url": "https://www.pocketgamer.com/love-and-deepspace/codes/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-22T02:45:00Z",
-      "gameIds": [
-        "love-and-deepspace"
       ],
       "kind": ""
     }

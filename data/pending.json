@@ -1129,6 +1129,18 @@
       "firstSeen": "2026-12-10",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-9692d768ae88608e",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "오컬트 FPS 건즈 오브 에스카톤 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324506",
+      "source": "Inven",
+      "firstSeen": "2026-12-11",
+      "approved": false,
+      "game": {}
     }
   ]
 }
