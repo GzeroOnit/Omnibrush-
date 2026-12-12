@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-11T15:04:39Z",
+  "updated": "2026-12-12T09:33:40Z",
   "items": [
+    {
+      "id": "b652462afb82729a",
+      "title": "「ブラウンダスト2」の次なるギリギリは，モザイク不要の際どさ。本来脱げるべき状況で脱げないのは没入感を損なう。「斬新な下品さ」を引き継ぐ新ディレクターのキム・スヨン氏に聞く［AGF2026］",
+      "url": "https://www.4gamer.net/games/046/G104645/20261206014/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-12T01:00:00Z",
+      "gameIds": [
+        "brown-dust-2"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "fef26af1ac625cc2",
+      "title": "Interview: Weiwei Xiao and Hailiang Yin discuss the challenges translating Azur Promilia into English",
+      "url": "https://www.pocketgamer.com/azur-promilia/weiwei-xiao-hailiang-yin/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-11T17:00:00Z",
+      "gameIds": [
+        "azur-promilia"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "401db61a8e5ff4d5",
+      "title": "「鳴潮」大型アップデートVer.4.0を12月22日に配信。年間大型新章が開幕し，新★5共鳴者「アンナ」「ルシェル」が登場",
+      "url": "https://www.4gamer.net/games/634/G063420/20261212003/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-11T16:01:17Z",
+      "gameIds": [
+        "wuthering-waves"
+      ],
+      "kind": ""
+    },
     {
       "id": "a4e87b1ee8bd1960",
       "title": "「アズールレーン」に新規UR「ル・ファンタスク」「ノルマンディー」が参戦。10周年プロジェクトの始動も発表",
@@ -21,10 +57,34 @@
       "lang": "ja",
       "published": "2026-12-11T13:18:27Z",
       "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
+        "honkai-star-rail",
+        "zenless-zone-zero"
       ],
       "kind": ""
+    },
+    {
+      "id": "f7a91e91ec782cf9",
+      "title": "Wuthering Waves version 4.0 update ‘Embers of the Everbright’ launches December 22",
+      "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-11T12:45:40Z",
+      "gameIds": [
+        "wuthering-waves"
+      ],
+      "kind": "release-date"
+    },
+    {
+      "id": "052ad03040de73a2",
+      "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
+      "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-11T12:30:13Z",
+      "gameIds": [
+        "honkai-star-rail"
+      ],
+      "kind": "release-date"
     },
     {
       "id": "056ca658e91f5b33",
@@ -131,6 +191,16 @@
         "honkai-star-rail"
       ],
       "kind": ""
+    },
+    {
+      "id": "c6f88038cd21d788",
+      "title": "CINDER CITY closed beta test set for March 2027",
+      "url": "https://www.gematsu.com/2026/12/cinder-city-closed-beta-test-set-for-march-2027",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-11T03:29:06Z",
+      "gameIds": [],
+      "kind": "beta"
     },
     {
       "id": "5ef8c71f5a39a942",
@@ -1629,72 +1699,6 @@
       "published": "2026-11-25T07:22:21Z",
       "gameIds": [],
       "kind": "release-date"
-    },
-    {
-      "id": "3179a069b60f2968",
-      "title": "크래프톤, 자체 개발 LLM '라온-1 미니' 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323828",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-25T05:09:20Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "41863b0ce3669046",
-      "title": "ホロライブのタレントが37人登場する新作ゲーム「ホロライブ麻雀 -ホロじゃん-」，正式サービスを開始。記念番組は11月27日に配信",
-      "url": "https://www.4gamer.net/games/049/G104900/20261125011/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-25T04:39:57Z",
-      "gameIds": [],
-      "kind": ""
-    },
-    {
-      "id": "73fe9ccecb514203",
-      "title": "캡콤, 메카닉 슈트VS공룡 슈터 '엑조프라이멀' 2027년 9월 서비스 종료",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323813",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-25T02:20:45Z",
-      "gameIds": [],
-      "kind": "end-of-service"
-    },
-    {
-      "id": "fc69c2fd0e89317a",
-      "title": "「アークナイツ：エンドフィールド」と「ピザーラ」のコラボが12月3日にスタート。ペリカなどのグッズが付属するコラボセットを販売",
-      "url": "https://www.4gamer.net/games/622/G062211/20261124044/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-24T11:39:07Z",
-      "gameIds": [
-        "arknights-endfield"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "bc350233801bf881",
-      "title": "「モンスターストライク」が世界累計DL数6000万，累計収益115億ドルを突破。パズルRPGの月間アクティブユーザー数は世界トップに",
-      "url": "https://www.4gamer.net/games/236/G023612/20261124038/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-24T11:03:00Z",
-      "gameIds": [
-        "monster-strike"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "046145b8ee17cedb",
-      "title": "「鳴潮」，Ver.4.0「永遠に灯る残り火」の実機プレビュー映像が公開。「アンナ」「ルシェル」の姿やメカ形態への変形に注目",
-      "url": "https://www.4gamer.net/games/634/G063420/20261124030/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-24T09:31:38Z",
-      "gameIds": [
-        "wuthering-waves"
-      ],
-      "kind": ""
     }
   ]
 }

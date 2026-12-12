@@ -1141,6 +1141,18 @@
       "firstSeen": "2026-12-11",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-c6f88038cd21d788",
+      "type": "news",
+      "detected": "beta",
+      "gameId": "",
+      "title": "CINDER CITY closed beta test set for March 2027",
+      "url": "https://www.gematsu.com/2026/12/cinder-city-closed-beta-test-set-for-march-2027",
+      "source": "Gematsu",
+      "firstSeen": "2026-12-12",
+      "approved": false,
+      "game": {}
     }
   ]
 }
