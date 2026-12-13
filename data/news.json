@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-13T04:25:26Z",
+  "updated": "2026-12-13T21:34:12Z",
   "items": [
+    {
+      "id": "6d1130a22b066f5b",
+      "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
+      "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-13T18:57:50Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "16411f1fbdf95502",
+      "title": "Solo Leveling Arise codes (December 2026)",
+      "url": "https://www.pocketgamer.com/solo-leveling-arise/codes/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-13T02:56:00Z",
+      "gameIds": [
+        "solo-leveling-arise"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "052c84ee9acb414b",
+      "title": "Stella Sora codes (December 2026)",
+      "url": "https://www.pocketgamer.com/stella-sora/codes/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-13T02:30:00Z",
+      "gameIds": [
+        "stella-sora"
+      ],
+      "kind": ""
+    },
     {
       "id": "b652462afb82729a",
       "title": "「ブラウンダスト2」の次なるギリギリは，モザイク不要の際どさ。本来脱げるべき状況で脱げないのは没入感を損なう。「斬新な下品さ」を引き継ぐ新ディレクターのキム・スヨン氏に聞く［AGF2026］",
@@ -57,8 +93,8 @@
       "lang": "ja",
       "published": "2026-12-11T13:18:27Z",
       "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
+        "honkai-star-rail",
+        "zenless-zone-zero"
       ],
       "kind": ""
     },
@@ -1380,30 +1416,6 @@
       "kind": "release-date"
     },
     {
-      "id": "16411f1fbdf95502",
-      "title": "Solo Leveling Arise codes (November 2026)",
-      "url": "https://www.pocketgamer.com/solo-leveling-arise/codes/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-29T02:56:00Z",
-      "gameIds": [
-        "solo-leveling-arise"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "052c84ee9acb414b",
-      "title": "Stella Sora codes (November 2026)",
-      "url": "https://www.pocketgamer.com/stella-sora/codes/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-29T02:30:00Z",
-      "gameIds": [
-        "stella-sora"
-      ],
-      "kind": ""
-    },
-    {
       "id": "554a8c41af331e75",
       "title": "[인터뷰] E7WC 2026 우승자 '키스' \"다른 사람과 두뇌 싸움하는 것이 에픽세븐의 매력\"",
       "url": "https://www.inven.co.kr/webzine/news/?news=323960",
@@ -1689,16 +1701,6 @@
       "published": "2026-11-25T08:30:00Z",
       "gameIds": [],
       "kind": "end-of-service"
-    },
-    {
-      "id": "c32f0eddfb344fd8",
-      "title": "하이브로, 삼국지 GO! 국내·글로벌 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323839",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-25T07:22:21Z",
-      "gameIds": [],
-      "kind": "release-date"
     }
   ]
 }
