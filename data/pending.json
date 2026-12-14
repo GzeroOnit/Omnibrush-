@@ -1153,6 +1153,30 @@
       "firstSeen": "2026-12-12",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-72f6b34c0baaafdd",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "정식 출시 거친 '패스 오브 엑자일2', 글로벌 동접 95만8천 명",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324559",
+      "source": "Inven",
+      "firstSeen": "2026-12-14",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-9d00a2597217a27d",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "슈퍼센트, AI 숏드라마 플랫폼 '하입릴스' 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324558",
+      "source": "Inven",
+      "firstSeen": "2026-12-14",
+      "approved": false,
+      "game": {}
     }
   ]
 }

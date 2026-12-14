@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-13T21:34:12Z",
+  "updated": "2026-12-14T14:02:43Z",
   "items": [
+    {
+      "id": "d521aaaef27af2be",
+      "title": "Silver Palace has finally launched for iOS and Android",
+      "url": "https://www.pocketgamer.com/silver-palace/release-ios-android/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-14T13:19:00Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "6e4cae89ab17617e",
+      "title": "「アークナイツ：エンドフィールド」，Mac App Store版のリリースが決定",
+      "url": "https://www.4gamer.net/games/067/G106725/20261214035/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-14T11:01:11Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "72f6b34c0baaafdd",
+      "title": "정식 출시 거친 '패스 오브 엑자일2', 글로벌 동접 95만8천 명",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324559",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-14T07:33:34Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "9d00a2597217a27d",
+      "title": "슈퍼센트, AI 숏드라마 플랫폼 '하입릴스' 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324558",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-14T07:24:19Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "ebd90532c16a77b4",
+      "title": "「ファイアーエムブレム ヒーローズ」，クリスマス衣装のフォトナ，コウカら4名が参戦。12月15日に召喚イベントを開始",
+      "url": "https://www.4gamer.net/games/369/G036904/20261214007/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-14T04:38:03Z",
+      "gameIds": [
+        "fire-emblem-heroes"
+      ],
+      "kind": ""
+    },
     {
       "id": "6d1130a22b066f5b",
       "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
@@ -1647,60 +1703,6 @@
       "published": "2026-11-26T03:21:07Z",
       "gameIds": [],
       "kind": "release-date"
-    },
-    {
-      "id": "22980ed0b533a74f",
-      "title": "「ファイアーエムブレム ヒーローズ」，英雄総選挙 シャドウズ杯1位のディミトリ，エーデルガルトが参戦。響心英雄のアルヴィングも同時実装",
-      "url": "https://www.4gamer.net/games/369/G036904/20261125022/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-26T03:00:00Z",
-      "gameIds": [
-        "fire-emblem-heroes"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "9608565c7e254a8b",
-      "title": "Shard Squad combines Vampire Survivors and Pokémon in a fast-paced roguelike, now in pre-registration",
-      "url": "https://www.pocketgamer.com/shard-squad/pre-registration-android-now-open/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-25T17:26:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "a184c8dd32e3aa16",
-      "title": "オンラインカードゲーム「デジモンアリシオン」，スマートフォン向けに配信開始。事前登録の特典で希少なカードを受け取れる",
-      "url": "https://www.4gamer.net/games/893/G089331/20261125056/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-25T11:21:37Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "0bd3d3438cb2926c",
-      "title": "The Pocket Gamer Podcast Episode 104 - Saints Row, Neverness to Everness, and much ado about GTA VI",
-      "url": "https://www.pocketgamer.com/podcast/pocket-gamer-podcast-episode-104/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-25T09:01:00Z",
-      "gameIds": [
-        "neverness-to-everness"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "9610be5da062ada6",
-      "title": "엑조프라이멀, 2027년 9월부로 서비스 종료",
-      "url": "https://bbs.ruliweb.com/news/read/232404",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-25T08:30:00Z",
-      "gameIds": [],
-      "kind": "end-of-service"
     }
   ]
 }
