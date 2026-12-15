@@ -1177,6 +1177,54 @@
       "firstSeen": "2026-12-14",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-814736d59fc45adc",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "Suikoden Star Leap enters global pre-registration as the pixel art RPG approaches launch",
+      "url": "https://www.pocketgamer.com/suikoden-star-leap/global-pre-registration/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-15",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-25bff88be12397fe",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "Long Gone lets you investigate a zombie-infested town with a fluffy feline friend, now in pre-registration",
+      "url": "https://www.pocketgamer.com/long-gone/pre-reg/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-15",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-f6889934c011ecd8",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "鬼殺隊と鬼に分かれて戦う「鬼滅の刃 血風剣戟モバイル」，2027年春に配信。ゲームの概要や事前登録など最新情報も公開に",
+      "url": "https://www.4gamer.net/games/067/G106732/20261215034/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-15",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-039b7aaa1faac7c6",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "",
+      "title": "スマホ向けドリフトレースゲーム「ドリフトスピリッツ」，2027年2月15日をもってサービス終了。有償通貨は本日で販売終了",
+      "url": "https://www.4gamer.net/games/238/G023898/20261215027/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-15",
+      "approved": false,
+      "game": {}
     }
   ]
 }

@@ -1,6 +1,82 @@
 {
-  "updated": "2026-12-14T14:02:43Z",
+  "updated": "2026-12-15T13:55:33Z",
   "items": [
+    {
+      "id": "814736d59fc45adc",
+      "title": "Suikoden Star Leap enters global pre-registration as the pixel art RPG approaches launch",
+      "url": "https://www.pocketgamer.com/suikoden-star-leap/global-pre-registration/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-15T13:48:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "f6889934c011ecd8",
+      "title": "鬼殺隊と鬼に分かれて戦う「鬼滅の刃 血風剣戟モバイル」，2027年春に配信。ゲームの概要や事前登録など最新情報も公開に",
+      "url": "https://www.4gamer.net/games/067/G106732/20261215034/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-15T10:45:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "039b7aaa1faac7c6",
+      "title": "スマホ向けドリフトレースゲーム「ドリフトスピリッツ」，2027年2月15日をもってサービス終了。有償通貨は本日で販売終了",
+      "url": "https://www.4gamer.net/games/238/G023898/20261215027/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-15T09:32:20Z",
+      "gameIds": [],
+      "kind": "end-of-service"
+    },
+    {
+      "id": "8de7d394020e6a5a",
+      "title": "「グランブルーファンタジー 緊急生放送」は本日配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+      "url": "https://www.4gamer.net/games/421/G042182/20261214031/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-14T23:00:00Z",
+      "gameIds": [
+        "granblue-fantasy"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "753a2aa27665f42c",
+      "title": "Preview: Wuthering Waves Version 4.0 looks to be the perfect time to jump into Kuro Games’ hit ARPG",
+      "url": "https://www.pocketgamer.com/wuthering-waves/version-4-0-preview/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-14T18:00:00Z",
+      "gameIds": [
+        "wuthering-waves"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "50853c3feb5dc54c",
+      "title": "Silver Palace tech guide - Download size, phone specifications, and crossplay",
+      "url": "https://www.pocketgamer.com/silver-palace/tech-guide-download-size-specs-and-more/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-14T15:24:00Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "25bff88be12397fe",
+      "title": "Long Gone lets you investigate a zombie-infested town with a fluffy feline friend, now in pre-registration",
+      "url": "https://www.pocketgamer.com/long-gone/pre-reg/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-14T15:00:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
     {
       "id": "d521aaaef27af2be",
       "title": "Silver Palace has finally launched for iOS and Android",
@@ -1627,82 +1703,6 @@
       "published": "2026-11-27T02:39:58Z",
       "gameIds": [],
       "kind": "pre-registration"
-    },
-    {
-      "id": "a67d592227ad656d",
-      "title": "Azur Promilia, Manju Games' creature-collecting RPG, is out now in Korea",
-      "url": "https://www.pocketgamer.com/azur-promilia/out-now-in-korea/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-26T13:33:00Z",
-      "gameIds": [
-        "azur-promilia"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "10e6abac2430fef4",
-      "title": "Monster Must Die is a new roguelike tower defence from Habby, now in pre-registration on Android",
-      "url": "https://www.pocketgamer.com/monster-must-die/now-in-pre-registration-for-android/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-26T13:29:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "3f07e2404ba88d54",
-      "title": "草薙 京や不知火 舞らSNK作品のキャラクターたちが集結する「SNKクロスオーバー」，事前登録をApp StoreとGoogle Playで開始",
-      "url": "https://www.4gamer.net/games/061/G106184/20261126032/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-26T09:30:06Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "89a7a91b28d9e26f",
-      "title": "MMORPG《救世者之樹：新世界》感恩公測開啟！《超人力霸王系列》聯動同步登場",
-      "url": "https://news.qoo-app.com/post/450525/tosn-ultraman-collab-obt",
-      "source": "QooApp News",
-      "lang": "zh",
-      "published": "2026-11-26T04:27:00Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "af7f94d661fc3ff7",
-      "title": "幻想的な生きもの「キボ」と旅するRPG「アズールプロミリア」，正式サービスを開始。リリース記念イベントも多数開催",
-      "url": "https://www.4gamer.net/games/784/G078489/20261126013/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-26T03:59:21Z",
-      "gameIds": [
-        "azur-promilia"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "b6a14495cda2895c",
-      "title": "「アズールプロミリア」かわいい美少女×かわいいキボで，かわいいの爆盛り！ 遊びの要素が多すぎて一生終わる気がしない大冒険へ【PR】",
-      "url": "https://www.4gamer.net/games/784/G078487/20261106032/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-26T03:43:37Z",
-      "gameIds": [
-        "azur-promilia"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "7b1a3682feb5a88b",
-      "title": "「Chill with You : Lo-Fi Story」，ストーリーを本編に追加する無料大型アップデート「君と見る夢」を配信開始。DLCは発売延期",
-      "url": "https://www.4gamer.net/games/906/G090607/20261126006/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-26T03:21:07Z",
-      "gameIds": [],
-      "kind": "release-date"
     }
   ]
 }
