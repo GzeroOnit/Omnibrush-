@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-15T13:55:33Z",
+  "updated": "2026-12-16T08:33:16Z",
   "items": [
+    {
+      "id": "d1a80d7e1e27da35",
+      "title": "카오스 제로 나이트메어, 결식 아동 지원 기부",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324644",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-16T07:06:35Z",
+      "gameIds": [
+        "chaos-zero-nightmare"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "c8544766ff221eff",
+      "title": "스마일게이트 ‘카오스 제로 나이트메어’, 오늘(16일) 희망스튜디오와 함께 결식 아동 지원 기부금 전달식 진행",
+      "url": "https://bbs.ruliweb.com/news/read/233463",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-16T06:43:01Z",
+      "gameIds": [
+        "chaos-zero-nightmare"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "d1db8522af9efc62",
+      "title": "컴투스홀딩스, 아스발드: 잔영 글로벌 사전예약",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324637",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-16T05:37:32Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "fd09c76b6bf196c9",
+      "title": "컴투스홀딩스, 신작 MMORPG ‘아스발드: 잔영’ 지난 15일(화) 사전예약 오픈",
+      "url": "https://bbs.ruliweb.com/news/read/233455",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-16T05:24:13Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "fc3394511de5f044",
+      "title": "スネージナヤはテイワットで最後に公開される国だけど“今後，旅人はより広大な世界を冒険”する？ 「原神」開発チームから気になる回答をもらった［インタビュー］",
+      "url": "https://www.4gamer.net/games/486/G048621/20261215033/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-16T04:00:00Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "3a71043473f2de77",
+      "title": "쿠키런: 킹덤, 새벽을 기다리는 성 업데이트",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324621",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-16T02:50:16Z",
+      "gameIds": [
+        "cookie-run-kingdom"
+      ],
+      "kind": ""
+    },
     {
       "id": "814736d59fc45adc",
       "title": "Suikoden Star Leap enters global pre-registration as the pixel art RPG approaches launch",
@@ -10,6 +78,30 @@
       "published": "2026-12-15T13:48:00Z",
       "gameIds": [],
       "kind": "pre-registration"
+    },
+    {
+      "id": "3244c1c6162f0042",
+      "title": "Silver Palace gacha rates and reroll guide for getting the best characters",
+      "url": "https://www.pocketgamer.com/silver-palace/gacha-rates-and-reroll-guide/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-15T11:32:00Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "436ecb96879d9a19",
+      "title": "Silver Palace beginner's guide - Five tips for rookie detectives getting started in Silvernia",
+      "url": "https://www.pocketgamer.com/silver-palace/beginners-guide/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-15T11:28:00Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
     },
     {
       "id": "f6889934c011ecd8",
@@ -30,6 +122,18 @@
       "published": "2026-12-15T09:32:20Z",
       "gameIds": [],
       "kind": "end-of-service"
+    },
+    {
+      "id": "5a9f4ee88dfaa3b8",
+      "title": "Blue Archive tier list - The definitive ranking of every student in class",
+      "url": "https://www.pocketgamer.com/blue-archive/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-15T06:00:00Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
     },
     {
       "id": "8de7d394020e6a5a",
@@ -225,8 +329,8 @@
       "lang": "ja",
       "published": "2026-12-11T13:18:27Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -1602,105 +1706,6 @@
       "source": "4Gamer (Smartphone)",
       "lang": "ja",
       "published": "2026-11-27T13:03:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "485ec45dc043e1f2",
-      "title": "Solo Leveling: Arise, Zenless Zone Zero, Tower of God: New World - We've Gacha Covered",
-      "url": "https://www.pocketgamer.com/weve-gacha-covered/november-27th-2026/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-11-27T09:40:00Z",
-      "gameIds": [
-        "solo-leveling-arise",
-        "zenless-zone-zero"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "07f64e5bd512df59",
-      "title": "리니지2 레볼루션, 10주년 업데이트 사전예약",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323951",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-27T07:54:59Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "acd27b8ff4aab74e",
-      "title": "에픽세븐 E7WC 2026, 28일 결승전 개최",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323949",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-27T07:31:00Z",
-      "gameIds": [
-        "epic-seven"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "ce0f0223b5a55b84",
-      "title": "스마일게이트 ‘에픽세븐’, 글로벌 e스포츠 축제 ‘E7WC 2026’ 결승전 개최 예고",
-      "url": "https://bbs.ruliweb.com/news/read/232530",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-11-27T06:33:17Z",
-      "gameIds": [
-        "epic-seven"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "3f422c98c83070cb",
-      "title": "「學園文豪ストレイドッグス」，2027年1月25日13：00をもってサービス終了",
-      "url": "https://www.4gamer.net/games/697/G069746/20261127022/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-27T06:01:42Z",
-      "gameIds": [],
-      "kind": "end-of-service"
-    },
-    {
-      "id": "36143bf0d474c684",
-      "title": "세시소프트, 천상비M2 12월 8일 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323942",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-27T05:39:43Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "3571436b7883289e",
-      "title": "뱀피르, 신규 서버 ONE 사전등록…12월 9일 오픈",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323938",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-27T04:31:39Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "6e367d1c10528a6a",
-      "title": "명일방주 오케스트라 콘서트, 내년 2월 서울 개최",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323935",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-27T03:43:04Z",
-      "gameIds": [
-        "arknights"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "d99ad6be2407f56b",
-      "title": "사전예약 30만 돌파! 일랜시아 모바일, 캐릭터 사전 생성 시작",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323924",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-27T02:39:58Z",
       "gameIds": [],
       "kind": "pre-registration"
     }

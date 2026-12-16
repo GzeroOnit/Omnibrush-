@@ -1225,6 +1225,30 @@
       "firstSeen": "2026-12-15",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-fd09c76b6bf196c9",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "컴투스홀딩스, 신작 MMORPG ‘아스발드: 잔영’ 지난 15일(화) 사전예약 오픈",
+      "url": "https://bbs.ruliweb.com/news/read/233455",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-16",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-d1db8522af9efc62",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "컴투스홀딩스, 아스발드: 잔영 글로벌 사전예약",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324637",
+      "source": "Inven",
+      "firstSeen": "2026-12-16",
+      "approved": false,
+      "game": {}
     }
   ]
 }
