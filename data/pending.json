@@ -1249,6 +1249,30 @@
       "firstSeen": "2026-12-16",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-e29fdbb73b3c84a5",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "KONAMI《幻想水滸傳 STAR LEAP》國際版開放預註冊！同步推出Coda Web Store 事前登錄活動",
+      "url": "https://news.qoo-app.com/post/452179/suikoden-star-leap-global-prereg",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-16",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-69fa3199c0f9f20e",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "《鬼滅之刃》手遊企劃改名重新出發！《鬼滅之刃 血風劍戟手遊》將於2027年春季推出，事前登錄同步進行中！",
+      "url": "https://news.qoo-app.com/post/452110/kimetsu-kengeki-mobile",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-16",
+      "approved": false,
+      "game": {}
     }
   ]
 }

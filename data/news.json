@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:33:16Z",
+  "updated": "2026-12-16T21:03:54Z",
   "items": [
     {
       "id": "d1a80d7e1e27da35",
@@ -36,6 +36,18 @@
       "kind": "pre-registration"
     },
     {
+      "id": "c9f708e852ac4f7f",
+      "title": "Girls Frontline 2 tier list - Version 3.0 with Welrlod",
+      "url": "https://www.pocketgamer.com/gfl2-exilium/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-16T05:30:00Z",
+      "gameIds": [
+        "girls-frontline-2-exilium"
+      ],
+      "kind": ""
+    },
+    {
       "id": "fd09c76b6bf196c9",
       "title": "컴투스홀딩스, 신작 MMORPG ‘아스발드: 잔영’ 지난 15일(화) 사전예약 오픈",
       "url": "https://bbs.ruliweb.com/news/read/233455",
@@ -44,6 +56,30 @@
       "published": "2026-12-16T05:24:13Z",
       "gameIds": [],
       "kind": "pre-registration"
+    },
+    {
+      "id": "6928ed56c3042abb",
+      "title": "Guardian Tales tier list of every character",
+      "url": "https://www.pocketgamer.com/guardian-tales/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-16T05:14:00Z",
+      "gameIds": [
+        "guardian-tales"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "a7c1e0004b87e03b",
+      "title": "Limbus Company tier list - The best Identities for each character",
+      "url": "https://www.pocketgamer.com/limbus-company/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-16T04:21:00Z",
+      "gameIds": [
+        "limbus-company"
+      ],
+      "kind": ""
     },
     {
       "id": "fc3394511de5f044",
@@ -56,6 +92,16 @@
         "genshin-impact"
       ],
       "kind": ""
+    },
+    {
+      "id": "e29fdbb73b3c84a5",
+      "title": "KONAMI《幻想水滸傳 STAR LEAP》國際版開放預註冊！同步推出Coda Web Store 事前登錄活動",
+      "url": "https://news.qoo-app.com/post/452179/suikoden-star-leap-global-prereg",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-16T03:39:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
     },
     {
       "id": "3a71043473f2de77",
@@ -76,6 +122,16 @@
       "source": "Pocket Gamer",
       "lang": "en",
       "published": "2026-12-15T13:48:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "69fa3199c0f9f20e",
+      "title": "《鬼滅之刃》手遊企劃改名重新出發！《鬼滅之刃 血風劍戟手遊》將於2027年春季推出，事前登錄同步進行中！",
+      "url": "https://news.qoo-app.com/post/452110/kimetsu-kengeki-mobile",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-15T12:04:00Z",
       "gameIds": [],
       "kind": "pre-registration"
     },
@@ -329,8 +385,8 @@
       "lang": "ja",
       "published": "2026-12-11T13:18:27Z",
       "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
+        "honkai-star-rail",
+        "zenless-zone-zero"
       ],
       "kind": ""
     },
@@ -1444,30 +1500,6 @@
       "kind": ""
     },
     {
-      "id": "c9f708e852ac4f7f",
-      "title": "Girls Frontline 2 tier list - Version 3.0 with Welrlod",
-      "url": "https://www.pocketgamer.com/gfl2-exilium/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-02T05:30:00Z",
-      "gameIds": [
-        "girls-frontline-2-exilium"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "6928ed56c3042abb",
-      "title": "Guardian Tales tier list of every character",
-      "url": "https://www.pocketgamer.com/guardian-tales/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-02T05:14:00Z",
-      "gameIds": [
-        "guardian-tales"
-      ],
-      "kind": ""
-    },
-    {
       "id": "6683b363971ce068",
       "title": "「原神」，Ver.7.3「彼女が愛する世界」予告番組を12月4日21：00から配信。サムネイルの中央にはアナスターシャ（CV：戸松 遥）の姿が",
       "url": "https://www.4gamer.net/games/486/G048621/20261202017/",
@@ -1674,40 +1706,6 @@
         "epic-seven"
       ],
       "kind": ""
-    },
-    {
-      "id": "dce5d50bd3771ee6",
-      "title": "[풍경기] 잠실 롯데시네마를 물들인 계승자들의 축제, '에픽세븐 월드 챔피언십 2026'",
-      "url": "https://www.inven.co.kr/webzine/news/?news=323958",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-11-28T03:19:49Z",
-      "gameIds": [
-        "epic-seven"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "db6e75cde39fcedd",
-      "title": "デッキ構築型ローグライクRPG「カオスゼロナイトメア」にマルチプレイが実装!? 新コンテンツ“連合作戦 - コアブレイク”を遊んできた［プレイレポ］",
-      "url": "https://www.4gamer.net/games/793/G079350/20261127005/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-28T00:00:00Z",
-      "gameIds": [
-        "chaos-zero-nightmare"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "25b43d5b8c3a4c65",
-      "title": "「なめこ」シリーズの最新作「冒険宿 なめこ亭」，App Storeで事前登録受付を開始。料理で冒険者をもてなす宿づくりゲーム",
-      "url": "https://www.4gamer.net/games/062/G106227/20261127055/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-11-27T13:03:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
     }
   ]
 }
