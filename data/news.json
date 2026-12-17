@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:02:51Z",
+  "updated": "2026-12-17T22:04:26Z",
   "items": [
     {
       "id": "e6bbc305a9f9a275",
@@ -19,6 +19,18 @@
       "lang": "ja",
       "published": "2026-12-17T09:39:56Z",
       "gameIds": [],
+      "kind": ""
+    },
+    {
+      "id": "c560b8a69b2192d1",
+      "title": "Pokémon Masters EX tier list - The best sync pairs to use",
+      "url": "https://www.pocketgamer.com/pokemon-masters-ex/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-17T08:00:00Z",
+      "gameIds": [
+        "pokemon-masters-ex"
+      ],
       "kind": ""
     },
     {
@@ -475,8 +487,8 @@
       "lang": "ja",
       "published": "2026-12-11T13:18:27Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -1476,18 +1488,6 @@
       "published": "2026-12-03T09:00:00Z",
       "gameIds": [
         "the-seven-deadly-sins-grand-cross"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "c560b8a69b2192d1",
-      "title": "Pokémon Masters EX tier list - The best sync pairs to use",
-      "url": "https://www.pocketgamer.com/pokemon-masters-ex/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-03T08:00:00Z",
-      "gameIds": [
-        "pokemon-masters-ex"
       ],
       "kind": ""
     },
