@@ -1285,6 +1285,18 @@
       "firstSeen": "2026-12-17",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-e6bbc305a9f9a275",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "スマホ版「溶鉄のマルフーシャ」，本日配信開始。兵士として招集された少女を操作して，国の防衛に努める",
+      "url": "https://www.4gamer.net/games/068/G106819/20261217042/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-17",
+      "approved": false,
+      "game": {}
     }
   ]
 }
