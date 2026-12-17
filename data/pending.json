@@ -1273,6 +1273,18 @@
       "firstSeen": "2026-12-16",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-54bb05993eeffbe0",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "코나미 ‘환상수호전 스타 리프’ 지난 15일(화)부터 사전등록 진행 중",
+      "url": "https://bbs.ruliweb.com/news/read/233520",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-17",
+      "approved": false,
+      "game": {}
     }
   ]
 }
