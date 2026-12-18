@@ -1297,6 +1297,18 @@
       "firstSeen": "2026-12-17",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-578c5e9b34b9020e",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "그라비티 레퀴엠M, 유럽·튀르키예 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324746",
+      "source": "Inven",
+      "firstSeen": "2026-12-18",
+      "approved": false,
+      "game": {}
     }
   ]
 }
