@@ -1309,6 +1309,54 @@
       "firstSeen": "2026-12-18",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-5495a7c385e68a2a",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "Chainsaw Man Devil Crush opens pre-registration for this sure-to-be-divisive mobile puzzler",
+      "url": "https://www.pocketgamer.com/chainsaw-man-devil-crush/pre-registration-now-open/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-18",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-2960943a740ad89f",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "スマホ向け新作「幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-」の事前登録受付がスタート。TVアニメをベースとした5対5のバトルRPG",
+      "url": "https://www.4gamer.net/games/068/G106859/20261218063/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-18",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-eae707e1a97c1734",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+      "url": "https://www.4gamer.net/games/018/G101880/20261218061/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-18",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-7270d3464abb9ac8",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "「One More Mix」の無料体験版が配信開始。“ドパガキ”と“冷笑ギャル”がDJ番組を通してさまざまな楽曲に出会うDJ体験リズムゲーム",
+      "url": "https://www.4gamer.net/games/068/G106854/20261218055/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-18",
+      "approved": false,
+      "game": {}
     }
   ]
 }
