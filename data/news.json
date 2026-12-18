@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:04:26Z",
+  "updated": "2026-12-18T05:22:03Z",
   "items": [
     {
       "id": "e6bbc305a9f9a275",
@@ -66,6 +66,18 @@
       "published": "2026-12-17T07:16:10Z",
       "gameIds": [
         "solo-leveling-arise"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "eeab013e86e71d29",
+      "title": "Wizardry Variants Daphne tier list and a reroll guide",
+      "url": "https://www.pocketgamer.com/wizardry-variants-daphne/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-17T06:26:00Z",
+      "gameIds": [
+        "wizardry-variants-daphne"
       ],
       "kind": ""
     },
@@ -487,8 +499,8 @@
       "lang": "ja",
       "published": "2026-12-11T13:18:27Z",
       "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
+        "honkai-star-rail",
+        "zenless-zone-zero"
       ],
       "kind": ""
     },
@@ -1500,18 +1512,6 @@
       "published": "2026-12-03T06:34:31Z",
       "gameIds": [],
       "kind": "release-date"
-    },
-    {
-      "id": "eeab013e86e71d29",
-      "title": "Wizardry Variants Daphne tier list and a reroll guide",
-      "url": "https://www.pocketgamer.com/wizardry-variants-daphne/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-03T06:26:00Z",
-      "gameIds": [
-        "wizardry-variants-daphne"
-      ],
-      "kind": ""
     },
     {
       "id": "3c4187b468edcda4",
