@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T05:11:26Z",
+  "updated": "2026-12-19T12:04:55Z",
   "items": [
+    {
+      "id": "0d0bc9cecda1e51e",
+      "title": "㈜카카오게임즈 ‘우마무스메 프리티 더비’, 지난 18일(금)부터 신규 스토리 이벤트 ‘말・마음・울려라’ 진행 중",
+      "url": "https://bbs.ruliweb.com/news/read/233610",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-19T01:48:11Z",
+      "gameIds": [
+        "umamusume-pretty-derby"
+      ],
+      "kind": ""
+    },
     {
       "id": "33eca6c4e7305ad0",
       "title": "Arknights teams up with My Little Pony for friendship-filled collaboration",
@@ -1695,18 +1707,6 @@
       "published": "2026-12-03T04:17:33Z",
       "gameIds": [],
       "kind": "end-of-service"
-    },
-    {
-      "id": "b3ddfe8fe53852cf",
-      "title": "「勝利の女神：NIKKE」，新SSRニケ「ブレッディ：サンタシュトーレン」「キリ：ブラインドルドルフ」が登場。クリスマスイベントも開催",
-      "url": "https://www.4gamer.net/games/456/G045622/20261203008/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-03T03:00:00Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
-      ],
-      "kind": ""
     }
   ]
 }
