@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T12:04:55Z",
+  "updated": "2026-12-19T17:04:09Z",
   "items": [
+    {
+      "id": "87e4fdeca07182e2",
+      "title": "「ブルーアーカイブ -Blue Archive-」，新イベント「ENGAGE! トリニティ・フォレストに潜む謎」が12月23日にスタート",
+      "url": "https://www.4gamer.net/games/519/G051983/20261219012/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-19T12:32:12Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
+    },
     {
       "id": "0d0bc9cecda1e51e",
       "title": "㈜카카오게임즈 ‘우마무스메 프리티 더비’, 지난 18일(금)부터 신규 스토리 이벤트 ‘말・마음・울려라’ 진행 중",
@@ -1697,16 +1709,6 @@
       "published": "2026-12-03T05:00:00Z",
       "gameIds": [],
       "kind": "beta"
-    },
-    {
-      "id": "41775f684a9ab6d3",
-      "title": "「信長の野望 20XX」，2027年1月29日17：00をもってサービス終了。前身の「信長の野望201X」から約11年8か月の歴史に幕",
-      "url": "https://www.4gamer.net/games/271/G027130/20261203017/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-03T04:17:33Z",
-      "gameIds": [],
-      "kind": "end-of-service"
     }
   ]
 }
