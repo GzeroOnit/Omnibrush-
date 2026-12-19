@@ -1357,6 +1357,42 @@
       "firstSeen": "2026-12-18",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-fa49e21b4bf433bc",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "用三消打倒惡魔！《鏈鋸人》首款手機遊戲《鏈鋸人 惡魔粉碎》開放全球事前登錄！",
+      "url": "https://news.qoo-app.com/post/452348/chainsaw-man-devilcrush",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-19",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-dbe0976d3cfff491",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "《幽☆遊☆白書 巔峰武術會 -BURNING SPIRIT-》事前登錄開跑！達成7萬人送「★3 浦飯幽助」",
+      "url": "https://news.qoo-app.com/post/452389/yuhaku-burning-spirit-prereg",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-19",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-53d7e490cf01ae31",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "《為美好的世界獻上祝福！》新作遊戲2027年2月上市！公開特別影片，事前登錄同步開跑",
+      "url": "https://news.qoo-app.com/post/452409/konosuba-machisuba-release-date",
+      "source": "QooApp News",
+      "firstSeen": "2026-12-19",
+      "approved": false,
+      "game": {}
     }
   ]
 }

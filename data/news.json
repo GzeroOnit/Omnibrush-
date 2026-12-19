@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:58:32Z",
+  "updated": "2026-12-19T05:11:26Z",
   "items": [
     {
       "id": "33eca6c4e7305ad0",
@@ -71,12 +71,32 @@
       "kind": ""
     },
     {
+      "id": "fa49e21b4bf433bc",
+      "title": "用三消打倒惡魔！《鏈鋸人》首款手機遊戲《鏈鋸人 惡魔粉碎》開放全球事前登錄！",
+      "url": "https://news.qoo-app.com/post/452348/chainsaw-man-devilcrush",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-18T14:49:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
       "id": "eae707e1a97c1734",
       "title": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
       "url": "https://www.4gamer.net/games/018/G101880/20261218061/",
       "source": "4Gamer (Smartphone)",
       "lang": "ja",
       "published": "2026-12-18T14:16:14Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "dbe0976d3cfff491",
+      "title": "《幽☆遊☆白書 巔峰武術會 -BURNING SPIRIT-》事前登錄開跑！達成7萬人送「★3 浦飯幽助」",
+      "url": "https://news.qoo-app.com/post/452389/yuhaku-burning-spirit-prereg",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-18T13:39:00Z",
       "gameIds": [],
       "kind": "pre-registration"
     },
@@ -113,6 +133,16 @@
         "umamusume-pretty-derby"
       ],
       "kind": ""
+    },
+    {
+      "id": "53d7e490cf01ae31",
+      "title": "《為美好的世界獻上祝福！》新作遊戲2027年2月上市！公開特別影片，事前登錄同步開跑",
+      "url": "https://news.qoo-app.com/post/452409/konosuba-machisuba-release-date",
+      "source": "QooApp News",
+      "lang": "zh",
+      "published": "2026-12-18T05:45:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
     },
     {
       "id": "578c5e9b34b9020e",
@@ -1675,40 +1705,6 @@
       "published": "2026-12-03T03:00:00Z",
       "gameIds": [
         "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "ae08f35839bd38d3",
-      "title": "「戦術義体」の少女たちを率いて終末世界を戦い抜く「Gate of Gates」，クローズドβテストを開始。期間は12月9日まで",
-      "url": "https://www.4gamer.net/games/059/G105911/20261202044/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-03T03:00:00Z",
-      "gameIds": [],
-      "kind": "beta"
-    },
-    {
-      "id": "886396c57e16f3cf",
-      "title": "《Pokémon Trading Card Game Pocket》全新擴充包「銀海傳說」12月16日登場！洛奇亞ex與年末年始活動情報公開",
-      "url": "https://news.qoo-app.com/post/450953/pokemon-tcg-pocket-silver-sea-legend",
-      "source": "QooApp News",
-      "lang": "zh",
-      "published": "2026-12-02T13:34:00Z",
-      "gameIds": [
-        "pokemon-tcg-pocket"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "6683b363971ce068",
-      "title": "「原神」，Ver.7.3「彼女が愛する世界」予告番組を12月4日21：00から配信。サムネイルの中央にはアナスターシャ（CV：戸松 遥）の姿が",
-      "url": "https://www.4gamer.net/games/486/G048621/20261202017/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-02T05:08:45Z",
-      "gameIds": [
-        "genshin-impact"
       ],
       "kind": ""
     }
