@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-20T12:15:10Z",
+  "updated": "2026-12-20T17:22:19Z",
   "items": [
+    {
+      "id": "6ef9bacd46e6a38b",
+      "title": "「ステラソラ」のクリスマスイベントが2026年12月22日のメンテナンス後に開幕。限定巡遊者「ナズナ（聖夜）」も同時に実装",
+      "url": "https://www.4gamer.net/games/867/G086701/20261220004/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-20T13:13:44Z",
+      "gameIds": [
+        "stella-sora"
+      ],
+      "kind": ""
+    },
     {
       "id": "ea07424cf6381711",
       "title": "[인터뷰] 800명 규모로 커진 선본 네트워크, 우중 PD가 말하는 '소녀전선 IP'의 다음 스텝",
@@ -10,6 +22,18 @@
       "published": "2026-12-20T08:05:00Z",
       "gameIds": [
         "girls-frontline"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "d841b39c6e2888e2",
+      "title": "Dislyte codes for free gems packs and more (December 2026)",
+      "url": "https://www.pocketgamer.com/dislyte/codes/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-20T01:50:00Z",
+      "gameIds": [
+        "dislyte"
       ],
       "kind": ""
     },
@@ -1691,26 +1715,6 @@
         "the-seven-deadly-sins-grand-cross"
       ],
       "kind": ""
-    },
-    {
-      "id": "1b5107fdc7eb8d7c",
-      "title": "플라이웨이게임즈, 왈츠앤잼 글로벌 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324165",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-03T06:34:31Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "3c4187b468edcda4",
-      "title": "㈜크래프톤의 ‘플라이웨이게임즈’, 액션 어드벤처 플랫포머 ‘왈츠앤잼’ 오늘(3일) 글로벌 정식 출시",
-      "url": "https://bbs.ruliweb.com/news/read/232826",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-03T06:16:43Z",
-      "gameIds": [],
-      "kind": "release-date"
     }
   ]
 }
