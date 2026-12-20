@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T17:04:09Z",
+  "updated": "2026-12-20T12:15:10Z",
   "items": [
+    {
+      "id": "ea07424cf6381711",
+      "title": "[인터뷰] 800명 규모로 커진 선본 네트워크, 우중 PD가 말하는 '소녀전선 IP'의 다음 스텝",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324793",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-20T08:05:00Z",
+      "gameIds": [
+        "girls-frontline"
+      ],
+      "kind": ""
+    },
     {
       "id": "87e4fdeca07182e2",
       "title": "「ブルーアーカイブ -Blue Archive-」，新イベント「ENGAGE! トリニティ・フォレストに潜む謎」が12月23日にスタート",
@@ -1699,16 +1711,6 @@
       "published": "2026-12-03T06:16:43Z",
       "gameIds": [],
       "kind": "release-date"
-    },
-    {
-      "id": "ec9c30279dd05dbd",
-      "title": "ターンの巻き戻しや時間停止を駆使して戦うRPG「MIRESI：視えない未来」，第1回クローズドβテストの参加者募集を開始",
-      "url": "https://www.4gamer.net/games/939/G093947/20261203012/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-03T05:00:00Z",
-      "gameIds": [],
-      "kind": "beta"
     }
   ]
 }
