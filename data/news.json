@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T21:36:17Z",
+  "updated": "2026-12-21T05:39:24Z",
   "items": [
+    {
+      "id": "a7e523b0b510416b",
+      "title": "적어도 스토리라는 자신의 무기는 확실하다, '실버 팰리스' 체험기",
+      "url": "https://bbs.ruliweb.com/news/read/233665",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-21T05:34:24Z",
+      "gameIds": [
+        "silver-palace"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "f64d8660ccf84bc4",
+      "title": "「グランブルーファンタジー」，本日14：00にサービス再開予定。約2週間のメンテナンスに対するお詫びと補てんで宝晶石計1万4700個などを用意",
+      "url": "https://www.4gamer.net/games/238/G023885/20261221010/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-21T04:04:44Z",
+      "gameIds": [
+        "granblue-fantasy"
+      ],
+      "kind": ""
+    },
     {
       "id": "cfb5b95418b96e90",
       "title": "7년 만에 같은 자리에서, ‘소녀전선2: 망명’ 2주년 음악회 ‘설하 인형 야상곡’",
@@ -1691,30 +1715,6 @@
       "published": "2026-12-03T16:28:00Z",
       "gameIds": [],
       "kind": "beta"
-    },
-    {
-      "id": "b303cd790755327b",
-      "title": "Chaos Zero Nightmare rolls out its multiplayer beta, letting you and your friends suffer together",
-      "url": "https://www.pocketgamer.com/chaos-zero-nightmare/multiplayer-beta/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-03T14:10:00Z",
-      "gameIds": [
-        "chaos-zero-nightmare"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "e0c15530d0f7ef33",
-      "title": "「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」，「HAPPY BIRTHDAY 日野森 雫 2026」開催！",
-      "url": "https://www.4gamer.net/games/476/G047609/20261203042/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-03T10:49:23Z",
-      "gameIds": [
-        "project-sekai"
-      ],
-      "kind": ""
     }
   ]
 }
