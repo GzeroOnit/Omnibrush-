@@ -1393,6 +1393,18 @@
       "firstSeen": "2026-12-19",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-e942610062fb9e72",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "destiny-rising",
+      "title": "Destiny: Rising shutting down as NetEase's take on Bungie's hit shooter fails to impress",
+      "url": "https://www.pocketgamer.com/destiny-rising/shutting-down/",
+      "source": "Pocket Gamer",
+      "firstSeen": "2026-12-21",
+      "approved": false,
+      "game": {}
     }
   ]
 }

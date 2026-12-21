@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-21T05:39:24Z",
+  "updated": "2026-12-21T15:18:25Z",
   "items": [
+    {
+      "id": "e942610062fb9e72",
+      "title": "Destiny: Rising shutting down as NetEase's take on Bungie's hit shooter fails to impress",
+      "url": "https://www.pocketgamer.com/destiny-rising/shutting-down/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-21T12:39:00Z",
+      "gameIds": [
+        "destiny-rising"
+      ],
+      "kind": "end-of-service"
+    },
+    {
+      "id": "b119a152e02fb825",
+      "title": "「ペルソナ５: The Phantom X」に「P3R」よりエリザベスが登場",
+      "url": "https://www.4gamer.net/games/840/G084066/20261221042/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-21T11:13:55Z",
+      "gameIds": [
+        "persona5-the-phantom-x"
+      ],
+      "kind": ""
+    },
     {
       "id": "a7e523b0b510416b",
       "title": "적어도 스토리라는 자신의 무기는 확실하다, '실버 팰리스' 체험기",
       "url": "https://bbs.ruliweb.com/news/read/233665",
       "source": "Ruliweb News",
       "lang": "ko",
-      "published": "2026-12-21T05:34:24Z",
+      "published": "2026-12-21T06:00:00Z",
       "gameIds": [
         "silver-palace"
       ],
@@ -1694,26 +1718,6 @@
       "gameIds": [
         "honkai-nexus-anima"
       ],
-      "kind": "beta"
-    },
-    {
-      "id": "014cfae12b1f8809",
-      "title": "Miresi: Invisible Future opens pre-registration for upcoming closed beta",
-      "url": "https://www.pocketgamer.com/miresi-invisible-future/closed-beta-applications-now-open/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-03T17:19:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "8d351fbab66e55b3",
-      "title": "Roco Kingdom celebrates impressive stats from closed beta as Morefun marks 16 years",
-      "url": "https://www.pocketgamer.com/roco-kingdom/beta-stats-and-morefun-anniversary/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-03T16:28:00Z",
-      "gameIds": [],
       "kind": "beta"
     }
   ]
