@@ -1,6 +1,146 @@
 {
-  "updated": "2026-12-21T15:18:25Z",
+  "updated": "2026-12-22T13:59:26Z",
   "items": [
+    {
+      "id": "9d5949c8221eda8c",
+      "title": "巨大艦「ロドス」の登場で物語が加速する。「アークナイツ：エンドフィールド」Ver.2.0先行プレイ――新機能で途中からの復帰も快適に",
+      "url": "https://www.4gamer.net/games/622/G062211/20261221001/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T12:55:58Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "2b7185f76959c9f0",
+      "title": "「勝利の女神：NIKKE」のフィギュア「ねんどろいど ベルベット」，予約受付開始。グッスマ公式ショップの特典は「泡立て器パーツ」",
+      "url": "https://www.4gamer.net/games/456/G045622/20261222054/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T11:57:04Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "1b435f53a0913471",
+      "title": "「原神」，新キャラクター「青枰」（ツィンピン）の情報を公開。神の目は「氷」，命ノ星座は「木野狐座」",
+      "url": "https://www.4gamer.net/games/486/G048621/20261222039/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T11:14:14Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "7314b4623f9031b1",
+      "title": "「ウマ娘 プリティーダービー」，12月23日11：00頃にサービス再開予定。約16日間の緊急メンテナンスのお詫びと補てんの内容を公開",
+      "url": "https://www.4gamer.net/games/414/G041434/20261222035/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T10:00:46Z",
+      "gameIds": [
+        "umamusume-pretty-derby"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "64a23b5aa304a9c1",
+      "title": "기가비트 게임 랩 ‘카드덱 마피아: 사립 버즈로 학원’ 오늘(22일) 스팀 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/233724",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-22T08:21:18Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "0b3a30881f0af51d",
+      "title": "「リ・ストーリー: 思い出修理屋」のモバイル版が配信開始。2000年代半ばの東京で，お客さんの思い出の品を修理しよう",
+      "url": "https://www.4gamer.net/games/069/G106918/20261222023/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T07:35:38Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "95fec43b9f1f4f70",
+      "title": "‘일곱 개의 대죄: Origin’, 대규모 업데이트 앞두고 23일 공식 방송 진행",
+      "url": "https://bbs.ruliweb.com/news/read/233721",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-22T07:06:25Z",
+      "gameIds": [
+        "the-seven-deadly-sins-origin"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "464b77bb4cd49033",
+      "title": "카메라 촬영 필수! 섀도우버스 월즈 비욘드, AI 부정 방지 대회 규정 도입",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324856",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-22T05:02:16Z",
+      "gameIds": [
+        "shadowverse-worlds-beyond"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "92baf4809e7eb663",
+      "title": "「原神」，キャラクター「萍末」（ピンマ）の情報を公開。物語初期から登場していた「ピンばあや」がついにプレイアブルキャラクターに",
+      "url": "https://www.4gamer.net/games/486/G048621/20261222014/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T04:52:56Z",
+      "gameIds": [
+        "genshin-impact"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "1bb97829c5304448",
+      "title": "[시연기] 로도스 아일랜드에 오신 걸 환영합니다 관리자… '명일방주: 엔드필드' 2.0",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324794",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-22T04:00:01Z",
+      "gameIds": [
+        "arknights"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "3c6c9bdabec4c1d3",
+      "title": "Preview: Arknights: Endfield’s 2.0 version is a treat for newcomers and veterans to the series alike",
+      "url": "https://www.pocketgamer.com/arknights-endfield/version-2-0-preview-event/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-22T04:00:00Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "bb1f20522ef7e9b6",
+      "title": "「モンスターハンターアウトランダーズ」，初月の市場別収益は日本が6割を占めてトップ。Sensor Towerが分析レポートを公開",
+      "url": "https://www.4gamer.net/games/667/G066758/20261222009/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-22T03:34:41Z",
+      "gameIds": [
+        "monster-hunter-outlanders"
+      ],
+      "kind": ""
+    },
     {
       "id": "e942610062fb9e72",
       "title": "Destiny: Rising shutting down as NetEase's take on Bungie's hit shooter fails to impress",
@@ -1581,144 +1721,6 @@
         "petit-planet"
       ],
       "kind": "release-date"
-    },
-    {
-      "id": "350b5f80d542849e",
-      "title": "「ウマ娘 プリティーダービー」の「ライスシャワー」がキャストドール（球体関節人形）に。ビジュアルを初公開",
-      "url": "https://www.4gamer.net/games/414/G041434/20261204048/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-04T10:38:37Z",
-      "gameIds": [
-        "umamusume-pretty-derby"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "92b552a93336d0b8",
-      "title": "Arknights Endfield tier list - plus Operator guides for every single one! (December 2026)",
-      "url": "https://www.pocketgamer.com/arknights-endfield/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-04T10:32:00Z",
-      "gameIds": [
-        "arknights-endfield"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "74f59c4f58276826",
-      "title": "머지 퍼즐 모모쿠 머지, 스팀 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324236",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-04T07:26:51Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "016961aacdfc3f37",
-      "title": "페이트/그랜드 오더, AGF서 9주년 부스 운영",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324229",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-04T07:08:08Z",
-      "gameIds": [
-        "fate-grand-order"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "ddf3edda0731cbc3",
-      "title": "넷마블, ‘AGF 2026’서 ‘페이트/그랜드 오더’ 한국 서비스 9주년 기념 부스 운영",
-      "url": "https://bbs.ruliweb.com/news/read/232923",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-04T06:08:11Z",
-      "gameIds": [
-        "fate-grand-order"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "ad7a70d7c14b6747",
-      "title": "Heaven Burns Red tier list and a reroll guide",
-      "url": "https://www.pocketgamer.com/heaven-burns-red/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-04T05:47:00Z",
-      "gameIds": [
-        "heaven-burns-red"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f4be23bc5ef49641",
-      "title": "Honkai Star Rail tier list - Pearl added",
-      "url": "https://www.pocketgamer.com/honkai-star-rail/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-04T05:26:00Z",
-      "gameIds": [
-        "honkai-star-rail"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "26391c16ca90a7ee",
-      "title": "킹스레이드 리버스, 100만 목표 사전예약 이벤트",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324219",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-04T03:36:25Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "72b298f94202dc1f",
-      "title": "「キングスレイド リバース」，事前登録連動イベントを開始。世界累計100万件達成で英雄31体と専用武器31種を獲得可能に【PR】",
-      "url": "https://www.4gamer.net/games/944/G094489/20261203027/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-04T03:00:00Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "dc859d2156bfccd2",
-      "title": "ついに正式リリース！ ライフシムの理想郷「プチプラネット」に飛び込もう［プレイレポ］",
-      "url": "https://www.4gamer.net/games/948/G094822/20261202038/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-04T01:00:00Z",
-      "gameIds": [
-        "petit-planet"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "9d6a92103862fc88",
-      "title": "Petit Planet review - \"It's the smallest moments that resound the most\"",
-      "url": "https://www.pocketgamer.com/petit-planet/review/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-04T01:00:00Z",
-      "gameIds": [
-        "petit-planet"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "a90442a7e4bf4350",
-      "title": "“小さいものはかわいい”の真理に気付いた，「崩壊：ネクサスアニマ」ファイナルβテストでの日々［プレイレポ］",
-      "url": "https://www.4gamer.net/games/940/G094046/20261203018/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-03T22:00:00Z",
-      "gameIds": [
-        "honkai-nexus-anima"
-      ],
-      "kind": "beta"
     }
   ]
 }

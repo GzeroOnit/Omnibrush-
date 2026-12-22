@@ -1405,6 +1405,30 @@
       "firstSeen": "2026-12-21",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-0b3a30881f0af51d",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "「リ・ストーリー: 思い出修理屋」のモバイル版が配信開始。2000年代半ばの東京で，お客さんの思い出の品を修理しよう",
+      "url": "https://www.4gamer.net/games/069/G106918/20261222023/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-22",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-64a23b5aa304a9c1",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "기가비트 게임 랩 ‘카드덱 마피아: 사립 버즈로 학원’ 오늘(22일) 스팀 정식 출시",
+      "url": "https://bbs.ruliweb.com/news/read/233724",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-22",
+      "approved": false,
+      "game": {}
     }
   ]
 }
