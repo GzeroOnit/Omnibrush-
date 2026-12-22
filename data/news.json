@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-22T13:59:26Z",
+  "updated": "2026-12-22T23:05:53Z",
   "items": [
+    {
+      "id": "4ef2ae0a2fa4d30c",
+      "title": "Interview: Gryphline CEO Yifeng Huang on Arknights: Endfield's explosive 2.0 update",
+      "url": "https://www.pocketgamer.com/arknights-endfield/yi-fan-gryphline-ceo-interview/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-22T18:00:00Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "b542b1b71228503c",
+      "title": "Ark Liberation sees Kemco and E-X-E Create bring a sci-fi JRPG to mobile as pre-registration opens",
+      "url": "https://www.pocketgamer.com/ark-liberation/now-in-pre-registration/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-22T14:00:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
     {
       "id": "9d5949c8221eda8c",
       "title": "巨大艦「ロドス」の登場で物語が加速する。「アークナイツ：エンドフィールド」Ver.2.0先行プレイ――新機能で途中からの復帰も快適に",
@@ -1697,30 +1719,6 @@
         "petit-planet"
       ],
       "kind": ""
-    },
-    {
-      "id": "cea245d16675fd21",
-      "title": "「アズールレーン」，9周年の歩みをデータで振り返る公式生放送を12月11日20：30から配信。第2部ではプレイヤーの反省エピソードを紹介",
-      "url": "https://www.4gamer.net/games/390/G039084/20261204060/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-04T11:41:35Z",
-      "gameIds": [
-        "azur-lane"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "08074e386654f947",
-      "title": "打造專屬星球！HoYoverse《星布谷地》12月4日全球公測！支援三平台互通，攜手《牧場物語》、《泰拉瑞亞》創作團隊共繪理想世界",
-      "url": "https://news.qoo-app.com/post/451193/petit-planet-global-launch",
-      "source": "QooApp News",
-      "lang": "zh",
-      "published": "2026-12-04T10:46:00Z",
-      "gameIds": [
-        "petit-planet"
-      ],
-      "kind": "release-date"
     }
   ]
 }
