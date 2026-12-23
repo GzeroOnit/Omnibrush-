@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-23T13:47:25Z",
+  "updated": "2026-12-23T22:56:08Z",
   "items": [
+    {
+      "id": "7a6c28a52befcaca",
+      "title": "「鳴潮」Ver.4.0試遊会のお祭り騒ぎをフォトレポート。無法者に，美男美女に，本社見学にと写真大量",
+      "url": "https://www.4gamer.net/games/634/G063420/20261211080/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-23T22:00:00Z",
+      "gameIds": [
+        "wuthering-waves"
+      ],
+      "kind": ""
+    },
     {
       "id": "1d8da75df71b9bf4",
       "title": "Sakamoto Days Pocket opens pre-registration for upcoming anime mobile spin-off",
@@ -1698,18 +1710,6 @@
       "published": "2026-12-06T02:52:47Z",
       "gameIds": [],
       "kind": "end-of-service"
-    },
-    {
-      "id": "838004a4783dff6e",
-      "title": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
-      "url": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-12-05T12:45:31Z",
-      "gameIds": [
-        "silver-palace"
-      ],
-      "kind": ""
     }
   ]
 }
