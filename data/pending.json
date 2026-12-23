@@ -1441,6 +1441,54 @@
       "firstSeen": "2026-12-22",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-97af3f7796e2f2ec",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "あみぐるみ姿のリラックマたちと遊園地を作るスマホ向けパズル「ゆるっとくらふと」，事前登録受付を開始。すみっコぐらしやたれぱんだも登場",
+      "url": "https://www.4gamer.net/games/069/G106936/20261223013/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-23",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-2cb3956bc32476d0",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "「DROIYAN M」，事前登録の受付を韓国で開始。PC向けに登場したMMORPGがスマートフォンで復活",
+      "url": "https://www.4gamer.net/games/069/G106931/20261223006/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-23",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-33ee8408ad4f3b28",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "㈜CTW ‘일기당천 Rival Rumble’ 사전등록 진행 및 첫 PV 공개",
+      "url": "https://bbs.ruliweb.com/news/read/233769",
+      "source": "Ruliweb News",
+      "firstSeen": "2026-12-23",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-3a59a07795de7456",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "건담 블리츠 오더, 23일 글로벌 사전등록 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324904",
+      "source": "Inven",
+      "firstSeen": "2026-12-23",
+      "approved": false,
+      "game": {}
     }
   ]
 }

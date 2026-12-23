@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-22T23:05:53Z",
+  "updated": "2026-12-23T05:59:34Z",
   "items": [
+    {
+      "id": "8c31c785ac5bc3f8",
+      "title": "넷마블 ‘몬길: STAR DIVE’ 연말 대규모 업데이트 오늘(23일) 진행",
+      "url": "https://bbs.ruliweb.com/news/read/233780",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-23T05:07:11Z",
+      "gameIds": [
+        "mongil-star-dive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "97af3f7796e2f2ec",
+      "title": "あみぐるみ姿のリラックマたちと遊園地を作るスマホ向けパズル「ゆるっとくらふと」，事前登録受付を開始。すみっコぐらしやたれぱんだも登場",
+      "url": "https://www.4gamer.net/games/069/G106936/20261223013/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-23T04:34:39Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "3a59a07795de7456",
+      "title": "건담 블리츠 오더, 23일 글로벌 사전등록 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324904",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-23T04:07:51Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "33ee8408ad4f3b28",
+      "title": "㈜CTW ‘일기당천 Rival Rumble’ 사전등록 진행 및 첫 PV 공개",
+      "url": "https://bbs.ruliweb.com/news/read/233769",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-23T04:00:44Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "2cb3956bc32476d0",
+      "title": "「DROIYAN M」，事前登録の受付を韓国で開始。PC向けに登場したMMORPGがスマートフォンで復活",
+      "url": "https://www.4gamer.net/games/069/G106931/20261223006/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-23T03:34:07Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
     {
       "id": "4ef2ae0a2fa4d30c",
       "title": "Interview: Gryphline CEO Yifeng Huang on Arknights: Endfield's explosive 2.0 update",
@@ -1657,66 +1709,6 @@
       "published": "2026-12-05T03:00:00Z",
       "gameIds": [
         "genshin-impact"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "d00fbefb804fb1c8",
-      "title": "[포토] 한국 플레이어와 첫 만남, '소녀전선: 블루코버넌트' AGF 2026",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324251",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-05T01:43:49Z",
-      "gameIds": [
-        "girls-frontline"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "66516f88499efa30",
-      "title": "「原神」Ver.7.3「彼女が愛する世界」が12月16日にリリース。テイワット終局の戦いが幕を開け，氷の女皇もプレイアブル化",
-      "url": "https://www.4gamer.net/games/486/G048621/20261204075/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-04T15:00:00Z",
-      "gameIds": [
-        "genshin-impact"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "32389033c1d2c87f",
-      "title": "[포토] AGF 2026 블루 아카이브 굿즈 총정리, 선생님이 방문해야 할 부스는?",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324242",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-04T13:18:26Z",
-      "gameIds": [
-        "blue-archive"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "0cf851011ad7dba3",
-      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
-      "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-12-04T13:17:52Z",
-      "gameIds": [
-        "genshin-impact"
-      ],
-      "kind": "release-date"
-    },
-    {
-      "id": "11f3a9e366aabb18",
-      "title": "Petit Planet lets you build and care for your own planet, out now on mobile",
-      "url": "https://www.pocketgamer.com/petit-planet/out-now-on-mobile/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-04T11:53:00Z",
-      "gameIds": [
-        "petit-planet"
       ],
       "kind": ""
     }
