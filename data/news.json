@@ -1,6 +1,111 @@
 {
-  "updated": "2026-12-23T05:59:34Z",
+  "updated": "2026-12-23T13:47:25Z",
   "items": [
+    {
+      "id": "1d8da75df71b9bf4",
+      "title": "Sakamoto Days Pocket opens pre-registration for upcoming anime mobile spin-off",
+      "url": "https://www.pocketgamer.com/sakamoto-days-pocket/pre-registration-now-open/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-23T13:14:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "d67ac377015a5074",
+      "title": "「プリンセスコネクト！Re:Dive」，12月24日12：00頃にサービス再開予定。お詫びと補てんでジュエル計1万7070個を配布",
+      "url": "https://www.4gamer.net/games/387/G038749/20261223030/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-23T10:08:21Z",
+      "gameIds": [
+        "princess-connect-redive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "6de9709b41d1a899",
+      "title": "スマホ向け放置型シミュレーション「ガンダム ブリッツオーダー」，事前登録受付を開始。リリース時に登場予定の機体も一部公開",
+      "url": "https://www.4gamer.net/games/050/G105040/20261223026/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-23T08:23:18Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "463f8715b1afee71",
+      "title": "카오스 제로 나이트메어, 시즌6 '에테아' 추가",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324916",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-23T07:12:49Z",
+      "gameIds": [
+        "chaos-zero-nightmare"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "7d93c67861250a4d",
+      "title": "블루 아카이브, 코믹마켓 7회 연속 서클 수 1위",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324913",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-23T07:12:03Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "e73877d717361b39",
+      "title": "스마일게이트 ‘카오스 제로 나이트메어’, 은하계 재해 신규 시즌 ‘불멸에 관한 가설’과 신규 전투원 ‘에테아’ 오늘(23일) 업데이트",
+      "url": "https://bbs.ruliweb.com/news/read/233785",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-23T07:09:30Z",
+      "gameIds": [
+        "chaos-zero-nightmare"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "8a8e4954def39743",
+      "title": "넷마블 ‘일곱 개의 대죄: GRAND CROSS’, ‘New Year 페스티벌 2027’ 업데이트 오늘(23일) 실시",
+      "url": "https://bbs.ruliweb.com/news/read/233784",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-23T06:29:32Z",
+      "gameIds": [
+        "the-seven-deadly-sins-grand-cross"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "08766734c842864d",
+      "title": "㈜넥슨, 5년간 서브컬처의 중심에 선 '블루 아카이브', 게임 안팎으로 IP 영향력 넓혀간다",
+      "url": "https://bbs.ruliweb.com/news/read/233782",
+      "source": "Ruliweb News",
+      "lang": "ko",
+      "published": "2026-12-23T06:06:56Z",
+      "gameIds": [
+        "blue-archive"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "5c3349288b26db3c",
+      "title": "「崩壊：スターレイル」，Ver.4.8「フィルムから来た旅人」へアップデート。「ゼンレスゾーンゼロ」とのコラボイベントが開催",
+      "url": "https://www.4gamer.net/games/599/G059954/20261223015/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-23T06:06:17Z",
+      "gameIds": [
+        "honkai-star-rail",
+        "zenless-zone-zero"
+      ],
+      "kind": ""
+    },
     {
       "id": "8c31c785ac5bc3f8",
       "title": "넷마블 ‘몬길: STAR DIVE’ 연말 대규모 업데이트 오늘(23일) 진행",
@@ -1603,112 +1708,6 @@
       "published": "2026-12-05T12:45:31Z",
       "gameIds": [
         "silver-palace"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "8eb10b0a4cfe81d9",
-      "title": "「白銀の城」，ガチャ100回分以上のリリース記念特典や★5キャラクターの獲得特典を発表。コナン・ドイル財団とのグローバルコラボ企画も",
-      "url": "https://www.4gamer.net/games/908/G090896/20261204059/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-05T12:30:00Z",
-      "gameIds": [],
-      "kind": "announcement"
-    },
-    {
-      "id": "b7df0917706f758f",
-      "title": "정식 서비스 콘텐츠 그리고 이후의 로드맵 공개, '실버 팰리스' 정식 출시 프리뷰 방송",
-      "url": "https://bbs.ruliweb.com/news/read/232939",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-05T12:20:00Z",
-      "gameIds": [
-        "silver-palace"
-      ],
-      "kind": "release-date"
-    },
-    {
-      "id": "50282e009116668c",
-      "title": "넷마블 ‘페이트/그랜드 오더’, ‘AGF 2026’서 로드맵 공개",
-      "url": "https://bbs.ruliweb.com/news/read/232940",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-05T11:00:00Z",
-      "gameIds": [
-        "fate-grand-order"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "388b50c6c5f0a9e9",
-      "title": "[AGF] 지휘관을 맞이한 승리의 날개호, '승리의 여신: 니케'",
-      "url": "https://bbs.ruliweb.com/news/read/232938",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-05T10:50:00Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "418aa1d0e4936ef0",
-      "title": "RAID: Shadow Legends best champions sorted by rarity",
-      "url": "https://www.pocketgamer.com/raid-shadow-legends/champions-tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-05T06:28:00Z",
-      "gameIds": [
-        "raid-shadow-legends"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "374a9b3b01905cff",
-      "title": "One Piece Treasure Cruise tier list",
-      "url": "https://www.pocketgamer.com/one-piece-treasure-cruise/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-05T05:57:00Z",
-      "gameIds": [
-        "one-piece-treasure-cruise"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "29cd6b7fbf0bd032",
-      "title": "Punishing Gray Raven tier list - All constructs ranked",
-      "url": "https://www.pocketgamer.com/punishing-gray-raven/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-05T05:29:00Z",
-      "gameIds": [
-        "punishing-gray-raven"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "9cebf6c4047221bd",
-      "title": "Reverse: 1999 tier list (December 2026)",
-      "url": "https://www.pocketgamer.com/reverse-1999-rpg/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-05T04:44:00Z",
-      "gameIds": [
-        "reverse-1999"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "12e19662a99ba284",
-      "title": "「原神」日本初の常設カフェ「原神CAFE」の来店予約受付がスタート。公式サイトではグランドメニューやグッズの情報も",
-      "url": "https://www.4gamer.net/games/486/G048621/20261205003/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-05T03:00:00Z",
-      "gameIds": [
-        "genshin-impact"
       ],
       "kind": ""
     }
