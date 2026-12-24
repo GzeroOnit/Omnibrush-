@@ -1537,6 +1537,18 @@
       "firstSeen": "2026-12-24",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-cc94aaecaf2ebc23",
+      "type": "news",
+      "detected": "end-of-service",
+      "gameId": "",
+      "title": "「銀魂 すまほ ばとるくろにくる」，2027年2月24日12：00にサービス終了。最終日まで復刻ガチャや覚醒イベントを開催予定",
+      "url": "https://www.4gamer.net/games/960/G096075/20261224019/",
+      "source": "4Gamer (Smartphone)",
+      "firstSeen": "2026-12-24",
+      "approved": false,
+      "game": {}
     }
   ]
 }

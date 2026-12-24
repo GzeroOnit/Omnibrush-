@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T06:02:57Z",
+  "updated": "2026-12-24T13:52:03Z",
   "items": [
+    {
+      "id": "910619d33a005c35",
+      "title": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
+      "url": "https://www.4gamer.net/games/022/G102284/20261224041/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-24T11:50:16Z",
+      "gameIds": [],
+      "kind": ""
+    },
+    {
+      "id": "cc94aaecaf2ebc23",
+      "title": "「銀魂 すまほ ばとるくろにくる」，2027年2月24日12：00にサービス終了。最終日まで復刻ガチャや覚醒イベントを開催予定",
+      "url": "https://www.4gamer.net/games/960/G096075/20261224019/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-24T07:06:16Z",
+      "gameIds": [],
+      "kind": "end-of-service"
+    },
     {
       "id": "0f7ed115fdad0156",
       "title": "천마: 복수자들, 24일 정식 출시",
@@ -157,8 +177,8 @@
       "lang": "ja",
       "published": "2026-12-23T06:06:17Z",
       "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
+        "honkai-star-rail",
+        "zenless-zone-zero"
       ],
       "kind": ""
     },
@@ -1682,30 +1702,6 @@
       "published": "2026-12-07T01:28:25Z",
       "gameIds": [
         "puzzle-and-dragons"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "0b669197ef239851",
-      "title": "Punishing: Gray Raven 7th anniversary - Everything you need to know about the RPG's epic festivities",
-      "url": "https://www.pocketgamer.com/punishing-gray-raven/7th-anniversary/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-06T13:00:00Z",
-      "gameIds": [
-        "punishing-gray-raven"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "075bc4f66c1eff0c",
-      "title": "[AGF] 전술인형과 함께 새로운 전장으로, 소녀전선: 블루 코버넌트",
-      "url": "https://bbs.ruliweb.com/news/read/232946",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-06T08:30:00Z",
-      "gameIds": [
-        "girls-frontline"
       ],
       "kind": ""
     }
