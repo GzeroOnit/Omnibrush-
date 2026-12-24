@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-23T22:56:08Z",
+  "updated": "2026-12-24T06:02:57Z",
   "items": [
+    {
+      "id": "0f7ed115fdad0156",
+      "title": "천마: 복수자들, 24일 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324940",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-24T03:27:32Z",
+      "gameIds": [],
+      "kind": "release-date"
+    },
+    {
+      "id": "8882d2b8e243d654",
+      "title": "「ファイアーエムブレム ヒーローズ」に紋章士英雄のカミラが参戦。12月25日にスタートするイベントの詳細が公開に",
+      "url": "https://www.4gamer.net/games/369/G036904/20261223016/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-24T03:00:00Z",
+      "gameIds": [
+        "fire-emblem-heroes"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "ba7084ddce9d6b68",
+      "title": "넷마블, '일곱 개의 대죄: Origin' 브랜드 사이트 오픈",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324930",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-24T00:50:26Z",
+      "gameIds": [
+        "the-seven-deadly-sins-origin"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "e02cff4ef9ad4708",
+      "title": "500대 500 전투, '삼국지: 난세격전' 사전예약 24일 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324928",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-24T00:48:17Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
     {
       "id": "7a6c28a52befcaca",
       "title": "「鳴潮」Ver.4.0試遊会のお祭り騒ぎをフォトレポート。無法者に，美男美女に，本社見学にと写真大量",
@@ -113,8 +157,8 @@
       "lang": "ja",
       "published": "2026-12-23T06:06:17Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -1664,52 +1708,6 @@
         "girls-frontline"
       ],
       "kind": ""
-    },
-    {
-      "id": "18418594927c4af3",
-      "title": "Tower of Fantasy tier list - Best weapons and characters for PVE and PVP",
-      "url": "https://www.pocketgamer.com/tower-of-fantasy/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-06T08:00:00Z",
-      "gameIds": [
-        "tower-of-fantasy"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "ef542347e11d3afe",
-      "title": "Wuthering Waves tier list and who to pick at the start",
-      "url": "https://www.pocketgamer.com/wuthering-waves/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-06T06:32:00Z",
-      "gameIds": [
-        "wuthering-waves"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "8e7e148e73ab8e59",
-      "title": "Genshin Impact tier list V7.2.0 - Mitya, Valeriy [December 2026]",
-      "url": "https://www.pocketgamer.com/genshin-impact/tier-list/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-06T06:23:00Z",
-      "gameIds": [
-        "genshin-impact"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "15173f8595bf4811",
-      "title": "男性向けタイトルに強いWemade Connect，新作を日本へ次々に投入。「ロストソード」は事前登録を受付中，「OZ」は日本でサービス終了したあのタイトルが男性向けに生まれ変わる！?［AGF2026］",
-      "url": "https://www.4gamer.net/games/037/G103729/20261206001/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-06T02:52:47Z",
-      "gameIds": [],
-      "kind": "end-of-service"
     }
   ]
 }

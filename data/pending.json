@@ -1513,6 +1513,30 @@
       "firstSeen": "2026-12-23",
       "approved": false,
       "game": {}
+    },
+    {
+      "id": "news-0f7ed115fdad0156",
+      "type": "news",
+      "detected": "release-date",
+      "gameId": "",
+      "title": "천마: 복수자들, 24일 정식 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324940",
+      "source": "Inven",
+      "firstSeen": "2026-12-24",
+      "approved": false,
+      "game": {}
+    },
+    {
+      "id": "news-e02cff4ef9ad4708",
+      "type": "news",
+      "detected": "pre-registration",
+      "gameId": "",
+      "title": "500대 500 전투, '삼국지: 난세격전' 사전예약 24일 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324928",
+      "source": "Inven",
+      "firstSeen": "2026-12-24",
+      "approved": false,
+      "game": {}
     }
   ]
 }
