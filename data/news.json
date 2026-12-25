@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-24T13:52:03Z",
+  "updated": "2026-12-25T05:58:41Z",
   "items": [
+    {
+      "id": "5bfd030d6aeeead3",
+      "title": "「学園アイドルマスター」の秦谷美鈴がキャストドールに。期間限定受注生産で，12月28日12：00から予約受付開始",
+      "url": "https://www.4gamer.net/games/778/G077853/20261225013/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-25T04:13:21Z",
+      "gameIds": [
+        "gakuen-idolmaster"
+      ],
+      "kind": ""
+    },
     {
       "id": "910619d33a005c35",
       "title": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
@@ -1692,18 +1704,6 @@
         "silver-palace"
       ],
       "kind": "announcement"
-    },
-    {
-      "id": "69ed86ee5ea7733e",
-      "title": "퍼즐앤드래곤, 신데렐라 걸즈 협업 7종 추가",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324279",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-07T01:28:25Z",
-      "gameIds": [
-        "puzzle-and-dragons"
-      ],
-      "kind": ""
     }
   ]
 }
