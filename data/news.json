@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T13:01:16Z",
+  "updated": "2026-12-26T21:48:58Z",
   "items": [
+    {
+      "id": "3dd66142f2dd6c4c",
+      "title": "Chaos Zero Nightmare, Wuthering Waves, The Seven Deadly Sins Grand Cross - We've Gacha Covered",
+      "url": "https://www.pocketgamer.com/weve-gacha-covered/december-26th-2026/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-26T14:34:00Z",
+      "gameIds": [
+        "the-seven-deadly-sins-grand-cross",
+        "chaos-zero-nightmare",
+        "wuthering-waves"
+      ],
+      "kind": ""
+    },
     {
       "id": "ea24a219daa78561",
       "title": "「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開",
@@ -201,8 +215,8 @@
       "lang": "ja",
       "published": "2026-12-23T06:06:17Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -1692,16 +1706,6 @@
       "source": "Ruliweb News",
       "lang": "ko",
       "published": "2026-12-07T05:04:46Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "23e33c64163f4d11",
-      "title": "오딘, 신규 클래스 듀얼 슈터 사전등록 시작",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324286",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-07T05:02:57Z",
       "gameIds": [],
       "kind": "pre-registration"
     }
