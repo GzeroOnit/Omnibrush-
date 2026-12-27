@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-27T05:49:23Z",
+  "updated": "2026-12-27T13:15:23Z",
   "items": [
+    {
+      "id": "16411f1fbdf95502",
+      "title": "Solo Leveling Arise codes (December 2026)",
+      "url": "https://www.pocketgamer.com/solo-leveling-arise/codes/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-27T02:56:00Z",
+      "gameIds": [
+        "solo-leveling-arise"
+      ],
+      "kind": ""
+    },
     {
       "id": "3dd66142f2dd6c4c",
       "title": "Chaos Zero Nightmare, Wuthering Waves, The Seven Deadly Sins Grand Cross - We've Gacha Covered",
@@ -215,8 +227,8 @@
       "lang": "ja",
       "published": "2026-12-23T06:06:17Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
@@ -515,18 +527,6 @@
       "published": "2026-12-20T08:05:00Z",
       "gameIds": [
         "girls-frontline"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "16411f1fbdf95502",
-      "title": "Solo Leveling Arise codes (December 2026)",
-      "url": "https://www.pocketgamer.com/solo-leveling-arise/codes/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-20T02:56:00Z",
-      "gameIds": [
-        "solo-leveling-arise"
       ],
       "kind": ""
     },
