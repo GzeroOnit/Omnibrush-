@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-27T22:15:43Z",
+  "updated": "2026-12-28T06:30:34Z",
   "items": [
+    {
+      "id": "26c0cc0cd0ae3a1b",
+      "title": "「ファイアーエムブレム ヒーローズ」，超英雄召喚イベント「温かな新年」を2027年1月1日に開始。晴れ着姿のキャラクターたちに注目",
+      "url": "https://www.4gamer.net/games/369/G036904/20261228015/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-28T04:41:21Z",
+      "gameIds": [
+        "fire-emblem-heroes"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "0c80f7407001d8cd",
+      "title": "「勝利の女神：NIKKE」，新SSRニケ「ドロシー：ゴッデス」を公開。新年特典やイベント報酬などで115回以上の無料募集が可能に",
+      "url": "https://www.4gamer.net/games/456/G045622/20261228005/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-28T03:01:22Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
     {
       "id": "16411f1fbdf95502",
       "title": "Solo Leveling Arise codes (December 2026)",
@@ -1686,28 +1710,6 @@
         "honkai-star-rail"
       ],
       "kind": ""
-    },
-    {
-      "id": "edee8959ebd5f368",
-      "title": "레벨 인피니트 ‘승리의 여신: 니케’, ‘AGF 2026’ 부스 6일(일) 성황리 마무리",
-      "url": "https://bbs.ruliweb.com/news/read/232987",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-07T05:14:04Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f02bad0b61c5b43f",
-      "title": "㈜카카오게임즈 ‘오딘: 발할라 라이징’ 신규 전직 클래스 ‘듀얼 슈터’ 사전등록 오늘(7일) 시작",
-      "url": "https://bbs.ruliweb.com/news/read/232985",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-07T05:04:46Z",
-      "gameIds": [],
-      "kind": "pre-registration"
     }
   ]
 }
