@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:30:34Z",
+  "updated": "2026-12-28T22:27:26Z",
   "items": [
     {
       "id": "26c0cc0cd0ae3a1b",
@@ -251,8 +251,8 @@
       "lang": "ja",
       "published": "2026-12-23T06:06:17Z",
       "gameIds": [
-        "honkai-star-rail",
-        "zenless-zone-zero"
+        "zenless-zone-zero",
+        "honkai-star-rail"
       ],
       "kind": ""
     },
