@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-28T22:27:26Z",
+  "updated": "2026-12-29T07:05:28Z",
   "items": [
+    {
+      "id": "b64f9825b91802ac",
+      "title": "페이트/그랜드 오더, 낙루의 날개 이벤트 실시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=325011",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-29T06:36:01Z",
+      "gameIds": [
+        "fate-grand-order"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "e3be00dc3758edc2",
+      "title": "'오딘Q: 발키리스콜', 한국·대만·일본 동시 사전예약 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=325001",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-29T03:27:27Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "4846b5851f9c7d4d",
+      "title": "Hadean Tactics opens pre-registration for its mobile roguelike deckbuilder",
+      "url": "https://www.pocketgamer.com/hadean-tactics/pre-registration-ios-android/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2026-12-29T03:00:00Z",
+      "gameIds": [],
+      "kind": "pre-registration"
+    },
+    {
+      "id": "689849deb61b0f41",
+      "title": "섀도우버스 월즈 비욘드, 신규 카드팩 출시",
+      "url": "https://www.inven.co.kr/webzine/news/?news=324997",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-29T01:38:18Z",
+      "gameIds": [
+        "shadowverse-worlds-beyond"
+      ],
+      "kind": ""
+    },
     {
       "id": "26c0cc0cd0ae3a1b",
       "title": "「ファイアーエムブレム ヒーローズ」，超英雄召喚イベント「温かな新年」を2027年1月1日に開始。晴れ着姿のキャラクターたちに注目",
@@ -1663,50 +1707,6 @@
       "published": "2026-12-07T11:16:15Z",
       "gameIds": [
         "zenless-zone-zero",
-        "honkai-star-rail"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "294067b03d2607f2",
-      "title": "마상소프트, 지난주 3일(목)부터 ‘콜오브카오스’ 신규 서버 ‘페오니아’ 사전예약 진행 중",
-      "url": "https://bbs.ruliweb.com/news/read/232997",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-07T07:02:58Z",
-      "gameIds": [],
-      "kind": "pre-registration"
-    },
-    {
-      "id": "8f5ad2959753307b",
-      "title": "Dragon Ball Legends best teams and combinations",
-      "url": "https://www.pocketgamer.com/dragon-ball-legends/best-teams/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-07T07:01:00Z",
-      "gameIds": [
-        "dragon-ball-legends"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "89585486fd5f40a3",
-      "title": "[신작투표소] 100만 동접 가능할까? POE2, ‘곧’ 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324273",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-07T06:47:42Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "53ca6a78630c1cdb",
-      "title": "「崩壊：スターレイル」，次なる開拓の舞台「ムメイカイ」の情報は12月11日に公開か。12月12日にはVer.5.0のキャラクター予告も",
-      "url": "https://www.4gamer.net/games/599/G059954/20261207012/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-07T05:21:30Z",
-      "gameIds": [
         "honkai-star-rail"
       ],
       "kind": ""
