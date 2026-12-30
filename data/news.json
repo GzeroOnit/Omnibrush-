@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-29T19:57:08Z",
+  "updated": "2026-12-30T06:24:22Z",
   "items": [
+    {
+      "id": "ca0c3df0dc2c9523",
+      "title": "우마무스메 프리티 더비, GS25 콜라보 30일 시작",
+      "url": "https://www.inven.co.kr/webzine/news/?news=325034",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-30T02:41:19Z",
+      "gameIds": [
+        "umamusume-pretty-derby"
+      ],
+      "kind": ""
+    },
     {
       "id": "2b5d9c6540186843",
       "title": "Arknights: Endfield version 2.0 update ‘The Pallid’s End’ launches January 7, 2027",
@@ -330,8 +342,8 @@
       "lang": "ja",
       "published": "2026-12-23T06:06:17Z",
       "gameIds": [
-        "zenless-zone-zero",
-        "honkai-star-rail"
+        "honkai-star-rail",
+        "zenless-zone-zero"
       ],
       "kind": ""
     },
@@ -1696,18 +1708,6 @@
       "published": "2026-12-08T03:40:01Z",
       "gameIds": [
         "fire-emblem-heroes"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "11840b94164f7559",
-      "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
-      "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-12-08T01:35:50Z",
-      "gameIds": [
-        "ananta"
       ],
       "kind": ""
     }
