@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-30T06:24:22Z",
+  "updated": "2026-12-30T19:30:58Z",
   "items": [
+    {
+      "id": "6e59b4fd24a3f7f6",
+      "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
+      "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+      "source": "Gematsu",
+      "lang": "en",
+      "published": "2026-12-30T14:41:55Z",
+      "gameIds": [
+        "zenless-zone-zero"
+      ],
+      "kind": "release-date"
+    },
     {
       "id": "ca0c3df0dc2c9523",
       "title": "우마무스메 프리티 더비, GS25 콜라보 30일 시작",
@@ -1698,18 +1710,6 @@
       "published": "2026-12-08T05:51:17Z",
       "gameIds": [],
       "kind": "beta"
-    },
-    {
-      "id": "1093acf6fbecf59f",
-      "title": "「ファイアーエムブレム ヒーローズ」，メインストーリー第11部が12月8日16：00に開幕。救世英雄のヴェロニカをはじめとした新英雄も参戦",
-      "url": "https://www.4gamer.net/games/369/G036904/20261208006/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-08T03:40:01Z",
-      "gameIds": [
-        "fire-emblem-heroes"
-      ],
-      "kind": ""
     }
   ]
 }
