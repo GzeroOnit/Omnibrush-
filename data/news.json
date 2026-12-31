@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-31T06:19:47Z",
+  "updated": "2026-12-31T19:50:05Z",
   "items": [
+    {
+      "id": "6aba2967fd5d8d58",
+      "title": "「アズールレーン」10周年プロジェクトの特設サイトがオープン。第1弾となるリアルイベントを2027年9月に開催",
+      "url": "https://www.4gamer.net/games/390/G039084/20270101001/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-31T16:38:24Z",
+      "gameIds": [
+        "azur-lane"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "e4368ff5bb3ecfc4",
+      "title": "「ウマ娘 プリティーダービー」，新ウマ娘「モーリス」（CV：水野 朔）を発表。年明けと同時に育成ウマ娘として実装予定",
+      "url": "https://www.4gamer.net/games/414/G041434/20261231001/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-31T14:15:08Z",
+      "gameIds": [
+        "umamusume-pretty-derby"
+      ],
+      "kind": "announcement"
+    },
     {
       "id": "aa12d28f3f5ac772",
       "title": "「プロセカ」，イベント「新春！すまいる大作戦☆」を開催。「[2027新春]ブルームフェスティバルガチャ」も実施",
@@ -1686,30 +1710,6 @@
       "published": "2026-12-08T09:31:26Z",
       "gameIds": [
         "heaven-burns-red"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "2d19e9bc54a78c59",
-      "title": "㈜넥슨 ‘블루 아카이브’ 메인스토리 2부 ‘오디세이아 편’ 업데이트 오늘(8일) 진행",
-      "url": "https://bbs.ruliweb.com/news/read/233045",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-08T07:11:29Z",
-      "gameIds": [
-        "blue-archive"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "c73ed3957b597e5c",
-      "title": "블루 아카이브, 메인스토리 2부 업데이트",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324335",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-08T07:06:31Z",
-      "gameIds": [
-        "blue-archive"
       ],
       "kind": ""
     }
