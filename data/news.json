@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-30T19:30:58Z",
+  "updated": "2026-12-31T06:19:47Z",
   "items": [
+    {
+      "id": "aa12d28f3f5ac772",
+      "title": "「プロセカ」，イベント「新春！すまいる大作戦☆」を開催。「[2027新春]ブルームフェスティバルガチャ」も実施",
+      "url": "https://www.4gamer.net/games/476/G047609/20261225069/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-31T06:00:00Z",
+      "gameIds": [],
+      "kind": ""
+    },
+    {
+      "id": "a544abfb396c33c9",
+      "title": "さようなら2026年。サービス終了を告げたタイトルにもお別れを",
+      "url": "https://www.4gamer.net/games/758/G075860/20261224025/",
+      "source": "4Gamer (Smartphone)",
+      "lang": "ja",
+      "published": "2026-12-31T04:00:00Z",
+      "gameIds": [],
+      "kind": "end-of-service"
+    },
+    {
+      "id": "f548f23ec697eeab",
+      "title": "승리의 여신: 니케, '도로시 갓데스' 풀보이스 이벤트로 신년 밝힌다",
+      "url": "https://www.inven.co.kr/webzine/news/?news=325057",
+      "source": "Inven",
+      "lang": "ko",
+      "published": "2026-12-31T01:47:49Z",
+      "gameIds": [
+        "goddess-of-victory-nikke"
+      ],
+      "kind": ""
+    },
     {
       "id": "6e59b4fd24a3f7f6",
       "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
@@ -1680,36 +1712,6 @@
         "blue-archive"
       ],
       "kind": ""
-    },
-    {
-      "id": "78de24065b730837",
-      "title": "세시소프트, 천상비M2 PC·모바일 정식 출시",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324332",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-08T06:53:21Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "42d71c7583d98fbd",
-      "title": "세시소프트 ‘천상비M2’, 오늘(8일) 정식 출시",
-      "url": "https://bbs.ruliweb.com/news/read/233043",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-08T06:34:16Z",
-      "gameIds": [],
-      "kind": "release-date"
-    },
-    {
-      "id": "88b35cb14ddb46ca",
-      "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-      "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-      "source": "Gematsu",
-      "lang": "en",
-      "published": "2026-12-08T05:51:17Z",
-      "gameIds": [],
-      "kind": "beta"
     }
   ]
 }
