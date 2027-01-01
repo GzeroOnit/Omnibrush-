@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-31T19:50:05Z",
+  "updated": "2027-01-01T19:51:35Z",
   "items": [
+    {
+      "id": "8c84deb8e93dccb4",
+      "title": "Arknights: Endfield announces release for version 2.0, and it's coming very, very soon",
+      "url": "https://www.pocketgamer.com/arknights-endfield/version-2-0-release-date-announced/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2027-01-01T13:23:00Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": "announcement"
+    },
     {
       "id": "6aba2967fd5d8d58",
       "title": "「アズールレーン」10周年プロジェクトの特設サイトがオープン。第1弾となるリアルイベントを2027年9月に開催",
@@ -1698,18 +1710,6 @@
       "published": "2026-12-08T13:28:00Z",
       "gameIds": [
         "ananta"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "f1769c42b5771616",
-      "title": "'클라나드', '헤븐 번즈 레드'의 마에다 준, 인두암으로 별세...향년 52세",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324339",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-08T09:31:26Z",
-      "gameIds": [
-        "heaven-burns-red"
       ],
       "kind": ""
     }
