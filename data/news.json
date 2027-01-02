@@ -1,6 +1,54 @@
 {
-  "updated": "2027-01-01T19:51:35Z",
+  "updated": "2027-01-02T13:43:28Z",
   "items": [
+    {
+      "id": "92b552a93336d0b8",
+      "title": "Arknights Endfield tier list - plus Operator guides for every single one! (January 2027)",
+      "url": "https://www.pocketgamer.com/arknights-endfield/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2027-01-02T10:32:00Z",
+      "gameIds": [
+        "arknights-endfield"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "b57545132cae38a7",
+      "title": "Arknights tier list - Operators ranked by class",
+      "url": "https://www.pocketgamer.com/arknights/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2027-01-02T04:01:00Z",
+      "gameIds": [
+        "arknights"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "c77970abe009dd17",
+      "title": "AFK Arena tier list - Misfortis – Fortune’s Folly",
+      "url": "https://www.pocketgamer.com/afk-arena/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2027-01-02T03:45:00Z",
+      "gameIds": [
+        "afk-arena"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "42e93d8953a4fbf8",
+      "title": "AFK Journey tier list - With Gwynet and Evie",
+      "url": "https://www.pocketgamer.com/afk-journey/tier-list/",
+      "source": "Pocket Gamer",
+      "lang": "en",
+      "published": "2027-01-02T03:38:00Z",
+      "gameIds": [
+        "afk-journey"
+      ],
+      "kind": ""
+    },
     {
       "id": "8c84deb8e93dccb4",
       "title": "Arknights: Endfield announces release for version 2.0, and it's coming very, very soon",
@@ -1666,52 +1714,6 @@
       "published": "2026-12-09T15:50:00Z",
       "gameIds": [],
       "kind": "pre-registration"
-    },
-    {
-      "id": "86e7729044b50114",
-      "title": "「アークナイツ：エンドフィールド」，劉慈欣氏のSF小説を原作とする映画「流転の地球3」とのコラボを発表",
-      "url": "https://www.4gamer.net/games/622/G062211/20261209030/",
-      "source": "4Gamer (Smartphone)",
-      "lang": "ja",
-      "published": "2026-12-09T08:48:50Z",
-      "gameIds": [
-        "arknights-endfield"
-      ],
-      "kind": "announcement"
-    },
-    {
-      "id": "822cc55f8e034d4d",
-      "title": "승리의 여신: 니케, 세 번째 오케스트라 개최",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324364",
-      "source": "Inven",
-      "lang": "ko",
-      "published": "2026-12-09T02:57:20Z",
-      "gameIds": [
-        "goddess-of-victory-nikke"
-      ],
-      "kind": ""
-    },
-    {
-      "id": "377cb465b7d0aa7b",
-      "title": "알케론, 얼리 액세스 중 서비스 종료 결정",
-      "url": "https://bbs.ruliweb.com/news/read/233051",
-      "source": "Ruliweb News",
-      "lang": "ko",
-      "published": "2026-12-08T14:51:57Z",
-      "gameIds": [],
-      "kind": "end-of-service"
-    },
-    {
-      "id": "4af0b05158cd239d",
-      "title": "Ananta's eight-minute trailer shows off the depth of its GTA-inspired world",
-      "url": "https://www.pocketgamer.com/project-mugen/new-eight-minute-trailer-released/",
-      "source": "Pocket Gamer",
-      "lang": "en",
-      "published": "2026-12-08T13:28:00Z",
-      "gameIds": [
-        "ananta"
-      ],
-      "kind": ""
     }
   ]
 }
